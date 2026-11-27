@@ -1,0 +1,4 @@
+Model,Precision,Recall,F1-Score,FPR,ROC-AUC,Latency (ms/log)
+Isolation Forest,0.5882,0.35,0.4389,0.0907,0.8141,0.0624
+Local Outlier Factor (LOF),0.375,0.075,0.125,0.0463,0.8655,0.0476
+One-Class SVM,0.7299,1.0,0.8439,0.137,0.9999,0.0296

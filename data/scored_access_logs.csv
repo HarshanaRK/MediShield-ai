@@ -1,0 +1,741 @@
+log_id,timestamp,user_id,role,user_department,patient_id,patient_department,action,access_granted,is_assigned_care_team,records_accessed_last_1hr,failed_attempts_last_1hr,is_off_hour,label,anomaly_type,hour,is_weekend,department_mismatch,role_code,action_code,privacy_risk_score,risk_severity,xai_explanation
+LOG_10000,2026-11-01 11:12:00,NUR_201,Nurse,Cardiology,PAT_1172,Oncology,VIEW_EHR,1,0,54,1,0,1,Bulk_Snooping,11,1,1,2,2,84.8,High,High access volume (54 records in 1 hr); Cross-department access (Cardiology -> Oncology)
+LOG_10002,2026-11-05 09:54:00,NUR_203,Nurse,Orthopedics,PAT_1056,Orthopedics,VIEW_EHR,1,1,4,0,0,0,Normal,9,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_10005,2026-11-02 16:22:00,DOC_102,Doctor,Oncology,PAT_1157,Oncology,VIEW_LABS,1,1,5,0,0,0,Normal,16,0,0,1,3,16.8,Low,Normal clinical access pattern
+LOG_10009,2026-11-26 15:31:00,ADM_401,Admin,Administration,PAT_1026,Cardiology,UPDATE_PRESCRIPTION,1,0,2,0,0,0,Normal,15,0,0,4,4,70.0,High,User not part of patient's assigned care team
+LOG_10014,2026-11-01 12:50:00,REC_301,Receptionist,General,PAT_1089,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,12,1,0,3,1,56.3,Medium,Normal clinical access pattern
+LOG_10015,2026-11-10 08:38:00,REC_301,Receptionist,General,PAT_1177,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,8,0,0,3,1,31.9,Low,Normal clinical access pattern
+LOG_10017,2026-11-02 13:13:00,REC_301,Receptionist,General,PAT_1082,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,13,0,0,3,1,31.9,Low,Normal clinical access pattern
+LOG_10018,2026-11-24 12:35:00,DOC_101,Doctor,Cardiology,PAT_1026,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,12,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_10019,2026-11-24 16:59:00,NUR_201,Nurse,Cardiology,PAT_1095,Cardiology,VIEW_EHR,1,1,59,0,0,1,Bulk_Snooping,16,0,0,2,2,24.3,Low,High access volume (59 records in 1 hr)
+LOG_10021,2026-11-23 11:07:00,NUR_203,Nurse,Orthopedics,PAT_1178,Orthopedics,VIEW_EHR,1,1,3,0,0,0,Normal,11,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_10022,2026-11-17 10:15:00,DOC_102,Doctor,Oncology,PAT_1114,General,VIEW_EHR,1,0,57,0,0,1,Bulk_Snooping,10,0,1,1,2,70.0,High,High access volume (57 records in 1 hr); Cross-department access (Oncology -> General)
+LOG_10023,2026-11-25 09:20:00,NUR_203,Nurse,Orthopedics,PAT_1044,Orthopedics,VIEW_EHR,1,1,1,0,0,0,Normal,9,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_10024,2026-11-23 02:32:00,NUR_203,Nurse,Orthopedics,PAT_1135,General,VIEW_EHR,1,0,11,0,1,1,Off_Hour_Access,2,0,1,2,2,57.7,Medium,Cross-department access (Orthopedics -> General); Access outside assigned shift hours
+LOG_10025,2026-11-03 11:40:00,DOC_101,Doctor,Cardiology,PAT_1174,Cardiology,VIEW_LABS,1,1,3,0,0,0,Normal,11,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_10026,2026-11-26 14:43:00,NUR_201,Nurse,Cardiology,PAT_1024,Cardiology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,14,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_10030,2026-11-13 16:51:00,ADM_401,Admin,Administration,PAT_1070,Oncology,UPDATE_PRESCRIPTION,1,0,6,0,0,0,Normal,16,0,0,4,4,83.6,High,User not part of patient's assigned care team
+LOG_10038,2026-11-22 08:03:00,DOC_103,Doctor,Neurology,PAT_1043,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,8,1,0,1,3,29.8,Low,Normal clinical access pattern
+LOG_10039,2026-11-03 06:03:00,NUR_202,Nurse,Oncology,PAT_1147,Oncology,VIEW_EHR,1,1,4,0,0,0,Normal,6,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_10041,2026-11-03 11:14:00,REC_301,Receptionist,General,PAT_1016,Orthopedics,VIEW_EHR,1,0,19,0,0,1,Cross_Department_Snooping,11,0,1,3,2,67.7,Medium,High access volume (19 records in 1 hr); Cross-department access (General -> Orthopedics)
+LOG_10042,2026-11-02 17:16:00,DOC_101,Doctor,Cardiology,PAT_1026,Cardiology,VIEW_LABS,1,1,2,0,0,0,Normal,17,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_10045,2026-11-03 10:03:00,DOC_101,Doctor,Cardiology,PAT_1102,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,10,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_10051,2026-11-17 12:54:00,NUR_203,Nurse,Orthopedics,PAT_1189,Orthopedics,VIEW_EHR,1,1,3,0,0,0,Normal,12,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_10055,2026-11-23 10:24:00,DOC_103,Doctor,Neurology,PAT_1030,Neurology,VIEW_LABS,1,1,1,0,0,0,Normal,10,0,0,1,3,20.7,Low,Normal clinical access pattern
+LOG_10058,2026-11-03 14:12:00,DOC_102,Doctor,Oncology,PAT_1054,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,14,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_10064,2026-11-08 14:34:00,DOC_102,Doctor,Oncology,PAT_1145,Cardiology,VIEW_EHR,1,0,61,1,0,1,Bulk_Snooping,14,1,1,1,2,86.5,High,High access volume (61 records in 1 hr); Cross-department access (Oncology -> Cardiology)
+LOG_10065,2026-11-21 10:53:00,NUR_203,Nurse,Orthopedics,PAT_1005,Orthopedics,VIEW_EHR,1,1,55,0,0,1,Bulk_Snooping,10,1,0,2,2,56.1,Medium,High access volume (55 records in 1 hr)
+LOG_10071,2026-11-08 18:33:00,DOC_102,Doctor,Oncology,PAT_1175,Oncology,VIEW_EHR,1,1,6,0,0,0,Normal,18,1,0,1,2,57.0,Medium,Normal clinical access pattern
+LOG_10079,2026-11-22 13:40:00,NUR_202,Nurse,Oncology,PAT_1004,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,5,5,0,1,Restricted_Probing,13,1,1,2,5,77.8,High,Cross-department access (Oncology -> General); Repeated restricted access failures (5 attempts)
+LOG_10094,2026-11-05 12:22:00,DOC_101,Doctor,Cardiology,PAT_1135,General,VIEW_EHR,1,0,18,0,0,1,Cross_Department_Snooping,12,0,1,1,2,70.0,High,High access volume (18 records in 1 hr); Cross-department access (Cardiology -> General)
+LOG_10095,2026-11-14 02:38:00,ADM_401,Admin,Administration,PAT_1115,Cardiology,VIEW_EHR,1,0,11,0,1,1,Off_Hour_Access,2,1,0,4,2,96.1,High,Access outside assigned shift hours
+LOG_10097,2026-11-12 10:20:00,ADM_401,Admin,Administration,PAT_1137,General,VIEW_LABS,1,0,4,0,0,0,Normal,10,0,0,4,3,62.7,Medium,User not part of patient's assigned care team
+LOG_10099,2026-11-25 14:59:00,ADM_401,Admin,Administration,PAT_1096,Cardiology,VIEW_EHR,1,0,65,0,0,1,Bulk_Snooping,14,0,0,4,2,74.3,High,High access volume (65 records in 1 hr)
+LOG_10102,2026-11-15 23:22:00,NUR_202,Nurse,Oncology,PAT_1014,Oncology,VIEW_EHR,1,1,4,0,0,0,Normal,23,1,0,2,2,37.8,Low,Normal clinical access pattern
+LOG_10104,2026-11-17 11:07:00,DOC_103,Doctor,Neurology,PAT_1127,Neurology,VIEW_EHR,1,1,2,0,0,0,Normal,11,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_10106,2026-11-08 09:00:00,ADM_401,Admin,Administration,PAT_1085,General,VIEW_LABS,1,0,1,0,0,0,Normal,9,1,0,4,3,93.4,High,User not part of patient's assigned care team
+LOG_10109,2026-11-18 15:09:00,REC_301,Receptionist,General,PAT_1158,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,15,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_10114,2026-11-19 11:33:00,REC_301,Receptionist,General,PAT_1122,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,11,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_10120,2026-11-04 02:30:00,DOC_101,Doctor,Cardiology,PAT_1088,Neurology,VIEW_EHR,1,0,10,0,1,1,Off_Hour_Access,2,0,1,1,2,70.0,High,Cross-department access (Cardiology -> Neurology); Access outside assigned shift hours
+LOG_10124,2026-11-18 09:43:00,NUR_201,Nurse,Cardiology,PAT_1169,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,9,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_10128,2026-11-02 09:11:00,ADM_401,Admin,Administration,PAT_1118,Orthopedics,VIEW_LABS,1,0,6,0,0,0,Normal,9,0,0,4,3,74.2,High,User not part of patient's assigned care team
+LOG_10130,2026-11-01 14:16:00,NUR_202,Nurse,Oncology,PAT_1113,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,4,4,0,1,Restricted_Probing,14,1,1,2,5,75.9,High,Cross-department access (Oncology -> General); Repeated restricted access failures (4 attempts)
+LOG_10131,2026-11-13 12:13:00,REC_301,Receptionist,General,PAT_1015,Neurology,VIEW_RESTRICTED_DIAGNOSIS,0,0,8,7,0,1,Restricted_Probing,12,0,1,3,5,74.5,High,Cross-department access (General -> Neurology); Repeated restricted access failures (7 attempts)
+LOG_10133,2026-11-06 06:00:00,NUR_202,Nurse,Oncology,PAT_1050,Oncology,VIEW_LABS,1,1,5,0,0,0,Normal,6,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_10135,2026-11-15 14:35:00,NUR_201,Nurse,Cardiology,PAT_1095,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,14,1,0,2,4,45.5,Medium,Normal clinical access pattern
+LOG_10136,2026-11-04 10:37:00,NUR_201,Nurse,Cardiology,PAT_1168,Orthopedics,VIEW_EHR,1,0,36,1,0,1,Bulk_Snooping,10,0,1,2,2,57.7,Medium,High access volume (36 records in 1 hr); Cross-department access (Cardiology -> Orthopedics)
+LOG_10137,2026-11-20 15:48:00,DOC_103,Doctor,Neurology,PAT_1174,Cardiology,VIEW_EHR,1,0,12,0,0,1,Cross_Department_Snooping,15,0,1,1,2,70.0,High,Cross-department access (Neurology -> Cardiology)
+LOG_10138,2026-11-08 23:45:00,NUR_202,Nurse,Oncology,PAT_1098,Oncology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,23,1,0,2,4,49.2,Medium,Normal clinical access pattern
+LOG_10143,2026-11-15 15:25:00,NUR_203,Nurse,Orthopedics,PAT_1189,Orthopedics,VIEW_EHR,1,1,6,0,0,0,Normal,15,1,0,2,2,56.1,Medium,Normal clinical access pattern
+LOG_10146,2026-11-13 13:32:00,DOC_103,Doctor,Neurology,PAT_1029,Neurology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,13,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_10150,2026-11-09 11:11:00,REC_301,Receptionist,General,PAT_1194,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,11,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_10159,2026-11-05 14:36:00,DOC_103,Doctor,Neurology,PAT_1031,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,14,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_10162,2026-11-08 15:36:00,ADM_401,Admin,Administration,PAT_1028,Orthopedics,UPDATE_PRESCRIPTION,1,0,5,0,0,0,Normal,15,1,0,4,4,94.0,High,User not part of patient's assigned care team
+LOG_10164,2026-11-11 13:32:00,NUR_202,Nurse,Oncology,PAT_1179,Oncology,VIEW_EHR,1,1,13,0,1,1,Off_Hour_Access,13,0,0,2,2,24.3,Low,Access outside assigned shift hours
+LOG_10166,2026-11-04 12:58:00,NUR_203,Nurse,Orthopedics,PAT_1178,Orthopedics,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,12,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_10167,2026-11-06 12:32:00,REC_301,Receptionist,General,PAT_1036,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,12,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_10168,2026-11-14 09:42:00,NUR_201,Nurse,Cardiology,PAT_1164,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,9,1,0,2,3,47.9,Medium,Normal clinical access pattern
+LOG_10169,2026-11-23 14:15:00,REC_301,Receptionist,General,PAT_1008,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,14,0,0,3,1,39.0,Low,Normal clinical access pattern
+LOG_10170,2026-11-15 10:39:00,NUR_203,Nurse,Orthopedics,PAT_1055,Orthopedics,VIEW_EHR,1,1,6,0,0,0,Normal,10,1,0,2,2,56.1,Medium,Normal clinical access pattern
+LOG_10171,2026-11-07 17:33:00,NUR_203,Nurse,Orthopedics,PAT_1055,Orthopedics,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,17,1,0,2,4,49.2,Medium,Normal clinical access pattern
+LOG_10172,2026-11-22 02:35:00,REC_301,Receptionist,General,PAT_1176,Cardiology,VIEW_EHR,1,0,5,0,1,1,Off_Hour_Access,2,1,1,3,2,80.7,High,Cross-department access (General -> Cardiology); Access outside assigned shift hours
+LOG_10173,2026-11-22 12:07:00,NUR_201,Nurse,Cardiology,PAT_1096,Cardiology,VIEW_EHR,1,1,34,1,0,1,Bulk_Snooping,12,1,0,2,2,56.1,Medium,High access volume (34 records in 1 hr)
+LOG_10176,2026-11-18 23:15:00,NUR_202,Nurse,Oncology,PAT_1066,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,23,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_10178,2026-11-18 17:09:00,DOC_101,Doctor,Cardiology,PAT_1096,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,17,0,0,1,4,29.7,Low,Normal clinical access pattern
+LOG_10179,2026-11-13 10:23:00,REC_301,Receptionist,General,PAT_1135,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,10,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_10180,2026-11-01 13:43:00,DOC_102,Doctor,Oncology,PAT_1109,Oncology,VIEW_LABS,1,1,1,0,0,0,Normal,13,1,0,1,3,54.5,Medium,Normal clinical access pattern
+LOG_10182,2026-11-08 13:46:00,DOC_103,Doctor,Neurology,PAT_1071,Oncology,VIEW_EHR,1,0,11,0,0,1,Cross_Department_Snooping,13,1,1,1,2,86.5,High,Cross-department access (Neurology -> Oncology)
+LOG_10186,2026-11-15 16:28:00,NUR_201,Nurse,Cardiology,PAT_1103,Neurology,VIEW_EHR,1,0,9,0,0,1,Cross_Department_Snooping,16,1,1,2,2,84.8,High,Cross-department access (Cardiology -> Neurology)
+LOG_10187,2026-11-17 15:57:00,NUR_201,Nurse,Cardiology,PAT_1026,Cardiology,VIEW_EHR,1,1,4,0,0,0,Normal,15,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_10200,2026-11-08 14:14:00,NUR_202,Nurse,Oncology,PAT_1017,Neurology,VIEW_EHR,1,0,31,1,0,1,Bulk_Snooping,14,1,1,2,2,84.8,High,High access volume (31 records in 1 hr); Cross-department access (Oncology -> Neurology)
+LOG_10202,2026-11-17 12:57:00,DOC_102,Doctor,Oncology,PAT_1170,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,12,0,0,1,4,23.2,Low,Normal clinical access pattern
+LOG_10208,2026-11-06 10:52:00,ADM_401,Admin,Administration,PAT_1157,Oncology,VIEW_EHR,1,0,1,0,0,0,Normal,10,0,0,4,2,85.6,High,User not part of patient's assigned care team
+LOG_10209,2026-11-13 15:00:00,DOC_101,Doctor,Cardiology,PAT_1164,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,15,0,0,1,4,23.2,Low,Normal clinical access pattern
+LOG_10211,2026-11-19 08:39:00,REC_301,Receptionist,General,PAT_1085,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,8,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10212,2026-11-12 02:41:00,NUR_202,Nurse,Oncology,PAT_1034,Oncology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,2,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_10215,2026-11-23 02:07:00,DOC_102,Doctor,Oncology,PAT_1033,Oncology,VIEW_EHR,1,1,13,0,1,1,Off_Hour_Access,2,0,0,1,2,49.4,Medium,Access outside assigned shift hours
+LOG_10220,2026-11-10 15:18:00,REC_301,Receptionist,General,PAT_1085,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,15,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10223,2026-11-16 13:38:00,REC_301,Receptionist,General,PAT_1061,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,13,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_10224,2026-11-11 02:27:00,REC_301,Receptionist,General,PAT_1133,Oncology,VIEW_EHR,1,0,7,0,1,1,Off_Hour_Access,2,0,1,3,2,67.7,Medium,Cross-department access (General -> Oncology); Access outside assigned shift hours
+LOG_10225,2026-11-07 14:05:00,NUR_201,Nurse,Cardiology,PAT_1054,Oncology,VIEW_EHR,1,0,16,0,0,1,Cross_Department_Snooping,14,1,1,2,2,84.8,High,High access volume (16 records in 1 hr); Cross-department access (Cardiology -> Oncology)
+LOG_10226,2026-11-23 12:18:00,DOC_103,Doctor,Neurology,PAT_1107,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,12,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_10227,2026-11-14 08:48:00,NUR_201,Nurse,Cardiology,PAT_1026,Cardiology,VIEW_LABS,1,1,6,0,0,0,Normal,8,1,0,2,3,56.4,Medium,Normal clinical access pattern
+LOG_10230,2026-11-15 02:24:00,DOC_102,Doctor,Oncology,PAT_1110,Oncology,VIEW_EHR,1,1,15,0,1,1,Off_Hour_Access,2,1,0,1,2,57.0,Medium,High access volume (15 records in 1 hr); Access outside assigned shift hours
+LOG_10231,2026-11-25 05:12:00,NUR_202,Nurse,Oncology,PAT_1014,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,5,0,0,2,4,9.2,Low,Normal clinical access pattern
+LOG_10232,2026-11-19 10:14:00,DOC_103,Doctor,Neurology,PAT_1065,Neurology,VIEW_EHR,1,1,2,0,0,0,Normal,10,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_10233,2026-11-25 14:26:00,DOC_102,Doctor,Oncology,PAT_1165,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,14,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_10242,2026-11-03 08:18:00,DOC_103,Doctor,Neurology,PAT_1151,Neurology,VIEW_EHR,1,1,3,0,0,0,Normal,8,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_10243,2026-11-10 15:47:00,REC_301,Receptionist,General,PAT_1126,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,15,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10245,2026-11-07 10:50:00,REC_301,Receptionist,General,PAT_1058,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,10,1,0,3,1,54.3,Medium,Normal clinical access pattern
+LOG_10247,2026-11-17 02:39:00,ADM_401,Admin,Administration,PAT_1091,Neurology,VIEW_EHR,1,0,10,0,1,1,Off_Hour_Access,2,0,0,4,2,74.3,High,Access outside assigned shift hours
+LOG_10252,2026-11-21 15:45:00,DOC_103,Doctor,Neurology,PAT_1127,Neurology,VIEW_LABS,1,1,1,0,0,0,Normal,15,1,0,1,3,54.5,Medium,Normal clinical access pattern
+LOG_10256,2026-11-26 10:04:00,DOC_101,Doctor,Cardiology,PAT_1148,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,10,0,0,1,4,40.1,Medium,Normal clinical access pattern
+LOG_10257,2026-11-17 10:22:00,NUR_201,Nurse,Cardiology,PAT_1074,Cardiology,VIEW_LABS,1,1,4,0,0,0,Normal,10,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_10258,2026-11-12 16:27:00,ADM_401,Admin,Administration,PAT_1064,Cardiology,VIEW_EHR,1,0,65,1,0,1,Bulk_Snooping,16,0,0,4,2,74.3,High,High access volume (65 records in 1 hr)
+LOG_10261,2026-11-04 09:56:00,NUR_201,Nurse,Cardiology,PAT_1005,Orthopedics,VIEW_RESTRICTED_DIAGNOSIS,0,0,6,8,0,1,Restricted_Probing,9,0,1,2,5,63.5,Medium,Cross-department access (Cardiology -> Orthopedics); Repeated restricted access failures (8 attempts)
+LOG_10270,2026-11-10 14:19:00,DOC_102,Doctor,Oncology,PAT_1116,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,14,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_10271,2026-11-22 09:22:00,DOC_101,Doctor,Cardiology,PAT_1078,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,12,10,0,1,Restricted_Probing,9,1,0,1,5,65.2,Medium,Repeated restricted access failures (10 attempts)
+LOG_10274,2026-11-15 12:11:00,REC_301,Receptionist,General,PAT_1004,General,VIEW_RESTRICTED_DIAGNOSIS,0,1,7,7,0,1,Restricted_Probing,12,1,0,3,5,73.9,High,Repeated restricted access failures (7 attempts)
+LOG_10275,2026-11-02 16:07:00,DOC_103,Doctor,Neurology,PAT_1077,Oncology,VIEW_EHR,1,0,15,1,0,1,Cross_Department_Snooping,16,0,1,1,2,70.0,High,High access volume (15 records in 1 hr); Cross-department access (Neurology -> Oncology)
+LOG_10277,2026-11-19 12:34:00,NUR_201,Nurse,Cardiology,PAT_1018,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,12,0,0,2,4,22.2,Low,Normal clinical access pattern
+LOG_10278,2026-11-15 09:47:00,ADM_401,Admin,Administration,PAT_1118,Orthopedics,VIEW_EHR,1,0,3,0,0,0,Normal,9,1,0,4,2,84.6,High,User not part of patient's assigned care team
+LOG_10280,2026-11-02 13:54:00,DOC_102,Doctor,Oncology,PAT_1143,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,5,4,0,1,Restricted_Probing,13,0,1,1,5,53.7,Medium,Cross-department access (Oncology -> Cardiology); Repeated restricted access failures (4 attempts)
+LOG_10285,2026-11-09 15:07:00,DOC_103,Doctor,Neurology,PAT_1017,Neurology,VIEW_EHR,1,1,4,0,0,0,Normal,15,0,0,1,2,22.2,Low,Normal clinical access pattern
+LOG_10286,2026-11-24 13:56:00,ADM_401,Admin,Administration,PAT_1048,General,VIEW_EHR,1,0,1,0,0,0,Normal,13,0,0,4,2,85.6,High,User not part of patient's assigned care team
+LOG_10290,2026-11-16 10:54:00,ADM_401,Admin,Administration,PAT_1118,Orthopedics,VIEW_LABS,1,0,2,0,0,0,Normal,10,0,0,4,3,61.0,Medium,User not part of patient's assigned care team
+LOG_10295,2026-11-17 15:07:00,DOC_103,Doctor,Neurology,PAT_1107,Neurology,VIEW_LABS,1,1,2,0,0,0,Normal,15,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_10296,2026-11-07 13:51:00,DOC_103,Doctor,Neurology,PAT_1161,Neurology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,13,1,0,1,4,55.7,Medium,Normal clinical access pattern
+LOG_10298,2026-11-06 13:54:00,NUR_202,Nurse,Oncology,PAT_1051,Oncology,VIEW_EHR,1,1,15,0,1,1,Off_Hour_Access,13,0,0,2,2,24.3,Low,High access volume (15 records in 1 hr); Access outside assigned shift hours
+LOG_10302,2026-11-17 02:12:00,DOC_103,Doctor,Neurology,PAT_1190,Oncology,VIEW_EHR,1,0,13,0,1,1,Off_Hour_Access,2,0,1,1,2,70.0,High,Cross-department access (Neurology -> Oncology); Access outside assigned shift hours
+LOG_10303,2026-11-25 08:56:00,NUR_203,Nurse,Orthopedics,PAT_1101,Orthopedics,VIEW_LABS,1,1,2,0,0,0,Normal,8,0,0,2,3,0.0,Low,Normal clinical access pattern
+LOG_10304,2026-11-23 09:00:00,ADM_401,Admin,Administration,PAT_1081,Oncology,VIEW_LABS,1,0,2,0,0,0,Normal,9,0,0,4,3,61.0,Medium,User not part of patient's assigned care team
+LOG_10305,2026-11-15 14:37:00,NUR_202,Nurse,Oncology,PAT_1031,Neurology,VIEW_EHR,1,0,49,0,0,1,Bulk_Snooping,14,1,1,2,2,84.8,High,High access volume (49 records in 1 hr); Cross-department access (Oncology -> Neurology)
+LOG_10312,2026-11-03 22:38:00,NUR_202,Nurse,Oncology,PAT_1157,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,22,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_10315,2026-11-26 11:03:00,NUR_201,Nurse,Cardiology,PAT_1006,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,11,0,0,2,4,22.2,Low,Normal clinical access pattern
+LOG_10318,2026-11-01 11:52:00,DOC_101,Doctor,Cardiology,PAT_1001,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,9,10,0,1,Restricted_Probing,11,1,0,1,5,65.2,Medium,Repeated restricted access failures (10 attempts)
+LOG_10320,2026-11-01 15:54:00,REC_301,Receptionist,General,PAT_1092,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,15,1,0,3,1,61.7,Medium,Normal clinical access pattern
+LOG_10321,2026-11-12 13:47:00,DOC_103,Doctor,Neurology,PAT_1111,Neurology,VIEW_LABS,1,1,5,0,0,0,Normal,13,0,0,1,3,16.8,Low,Normal clinical access pattern
+LOG_10325,2026-11-25 15:11:00,DOC_103,Doctor,Neurology,PAT_1030,Neurology,VIEW_EHR,1,1,2,0,0,0,Normal,15,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_10326,2026-11-26 13:19:00,NUR_202,Nurse,Oncology,PAT_1196,Cardiology,VIEW_EHR,1,0,15,0,1,1,Off_Hour_Access,13,0,1,2,2,57.7,Medium,High access volume (15 records in 1 hr); Cross-department access (Oncology -> Cardiology); Access outside assigned shift hours
+LOG_10331,2026-11-07 16:19:00,ADM_401,Admin,Administration,PAT_1065,Neurology,VIEW_LABS,1,0,5,0,0,0,Normal,16,1,0,4,3,89.1,High,User not part of patient's assigned care team
+LOG_10333,2026-11-23 16:44:00,NUR_203,Nurse,Orthopedics,PAT_1035,Orthopedics,VIEW_LABS,1,1,3,0,0,0,Normal,16,0,0,2,3,6.9,Low,Normal clinical access pattern
+LOG_10339,2026-11-02 13:41:00,REC_301,Receptionist,General,PAT_1049,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,13,0,0,3,1,31.9,Low,Normal clinical access pattern
+LOG_10342,2026-11-14 09:49:00,REC_301,Receptionist,General,PAT_1126,General,VIEW_RESTRICTED_DIAGNOSIS,0,1,12,4,0,1,Restricted_Probing,9,1,0,3,5,73.9,High,Repeated restricted access failures (4 attempts)
+LOG_10343,2026-11-04 01:50:00,NUR_202,Nurse,Oncology,PAT_1180,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,1,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_10347,2026-11-04 02:24:00,NUR_203,Nurse,Orthopedics,PAT_1179,Oncology,VIEW_EHR,1,0,12,0,1,1,Off_Hour_Access,2,0,1,2,2,57.7,Medium,Cross-department access (Orthopedics -> Oncology); Access outside assigned shift hours
+LOG_10353,2026-11-03 10:31:00,DOC_102,Doctor,Oncology,PAT_1046,Oncology,VIEW_LABS,1,1,6,0,0,0,Normal,10,0,0,1,3,37.0,Low,Normal clinical access pattern
+LOG_10355,2026-11-15 10:20:00,REC_301,Receptionist,General,PAT_1158,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,10,1,0,3,1,74.9,High,Normal clinical access pattern
+LOG_10357,2026-11-16 10:47:00,DOC_103,Doctor,Neurology,PAT_1062,Neurology,VIEW_LABS,1,1,6,0,0,0,Normal,10,0,0,1,3,37.0,Low,Normal clinical access pattern
+LOG_10360,2026-11-12 16:31:00,NUR_201,Nurse,Cardiology,PAT_1136,Cardiology,VIEW_EHR,1,1,6,0,0,0,Normal,16,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_10370,2026-11-17 13:31:00,DOC_101,Doctor,Cardiology,PAT_1001,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,13,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_10371,2026-11-23 10:53:00,NUR_202,Nurse,Oncology,PAT_1143,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,5,10,0,1,Restricted_Probing,10,0,1,2,5,51.2,Medium,Cross-department access (Oncology -> Cardiology); Repeated restricted access failures (10 attempts)
+LOG_10376,2026-11-11 11:26:00,REC_301,Receptionist,General,PAT_1072,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,11,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10378,2026-11-08 10:53:00,DOC_102,Doctor,Oncology,PAT_1053,Cardiology,VIEW_EHR,1,0,55,0,0,1,Bulk_Snooping,10,1,1,1,2,86.5,High,High access volume (55 records in 1 hr); Cross-department access (Oncology -> Cardiology)
+LOG_10379,2026-11-01 12:44:00,ADM_401,Admin,Administration,PAT_1057,Orthopedics,VIEW_EHR,1,0,4,0,0,0,Normal,12,1,0,4,2,86.7,High,User not part of patient's assigned care team
+LOG_10382,2026-11-07 15:35:00,ADM_401,Admin,Administration,PAT_1035,Orthopedics,VIEW_LABS,1,0,6,0,0,0,Normal,15,1,0,4,3,96.8,High,User not part of patient's assigned care team
+LOG_10385,2026-11-26 04:16:00,NUR_202,Nurse,Oncology,PAT_1172,Oncology,VIEW_LABS,1,1,4,0,0,0,Normal,4,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_10387,2026-11-24 15:11:00,REC_301,Receptionist,General,PAT_1134,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,15,0,0,3,1,39.0,Low,Normal clinical access pattern
+LOG_10398,2026-11-10 16:01:00,ADM_401,Admin,Administration,PAT_1128,General,VIEW_EHR,1,0,4,0,0,0,Normal,16,0,0,4,2,58.2,Medium,User not part of patient's assigned care team
+LOG_10406,2026-11-01 11:32:00,REC_301,Receptionist,General,PAT_1177,General,VIEW_EHR,1,1,29,0,0,1,Bulk_Snooping,11,1,0,3,2,64.0,Medium,High access volume (29 records in 1 hr)
+LOG_10412,2026-11-25 13:46:00,NUR_201,Nurse,Cardiology,PAT_1096,Cardiology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,13,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_10421,2026-11-05 15:18:00,NUR_201,Nurse,Cardiology,PAT_1018,Cardiology,VIEW_EHR,1,1,6,0,0,0,Normal,15,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_10422,2026-11-14 11:09:00,ADM_401,Admin,Administration,PAT_1188,Oncology,VIEW_LABS,1,0,2,0,0,0,Normal,11,1,0,4,3,86.6,High,User not part of patient's assigned care team
+LOG_10425,2026-11-21 13:22:00,ADM_401,Admin,Administration,PAT_1117,Orthopedics,VIEW_EHR,1,0,51,1,0,1,Bulk_Snooping,13,1,0,4,2,96.1,High,High access volume (51 records in 1 hr)
+LOG_10428,2026-11-20 08:36:00,DOC_103,Doctor,Neurology,PAT_1149,Neurology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,8,0,0,1,4,40.1,Medium,Normal clinical access pattern
+LOG_10429,2026-11-20 11:07:00,REC_301,Receptionist,General,PAT_1042,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,11,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_10431,2026-11-03 14:33:00,DOC_101,Doctor,Cardiology,PAT_1027,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,14,0,0,1,4,40.1,Medium,Normal clinical access pattern
+LOG_10434,2026-11-03 14:45:00,DOC_102,Doctor,Oncology,PAT_1065,Neurology,VIEW_EHR,1,0,38,1,0,1,Bulk_Snooping,14,0,1,1,2,70.0,High,High access volume (38 records in 1 hr); Cross-department access (Oncology -> Neurology)
+LOG_10435,2026-11-25 13:55:00,NUR_202,Nurse,Oncology,PAT_1071,Oncology,VIEW_EHR,1,1,9,0,1,1,Off_Hour_Access,13,0,0,2,2,24.3,Low,Access outside assigned shift hours
+LOG_10437,2026-11-08 15:10:00,NUR_201,Nurse,Cardiology,PAT_1174,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,15,1,0,2,4,45.5,Medium,Normal clinical access pattern
+LOG_10438,2026-11-02 13:44:00,REC_301,Receptionist,General,PAT_1152,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,13,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_10443,2026-11-05 12:44:00,ADM_401,Admin,Administration,PAT_1180,Oncology,VIEW_LABS,1,0,6,0,0,0,Normal,12,0,0,4,3,74.2,High,User not part of patient's assigned care team
+LOG_10445,2026-11-18 14:22:00,ADM_401,Admin,Administration,PAT_1151,Neurology,VIEW_EHR,1,0,3,0,0,0,Normal,14,0,0,4,2,60.0,Medium,User not part of patient's assigned care team
+LOG_10446,2026-11-07 18:27:00,DOC_102,Doctor,Oncology,PAT_1109,Oncology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,18,1,0,1,4,57.4,Medium,Normal clinical access pattern
+LOG_10447,2026-11-02 10:19:00,DOC_103,Doctor,Neurology,PAT_1015,Neurology,VIEW_LABS,1,1,4,0,0,0,Normal,10,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_10448,2026-11-01 13:15:00,REC_301,Receptionist,General,PAT_1049,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,13,1,0,3,1,58.0,Medium,Normal clinical access pattern
+LOG_10449,2026-11-08 04:28:00,NUR_202,Nurse,Oncology,PAT_1086,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,4,1,0,2,2,32.5,Low,Normal clinical access pattern
+LOG_10452,2026-11-14 08:42:00,NUR_201,Nurse,Cardiology,PAT_1106,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,8,1,0,2,4,49.2,Medium,Normal clinical access pattern
+LOG_10453,2026-11-09 11:41:00,NUR_201,Nurse,Cardiology,PAT_1115,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,11,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_10454,2026-11-07 12:38:00,REC_301,Receptionist,General,PAT_1078,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,10,5,0,1,Restricted_Probing,12,1,1,3,5,95.6,High,Cross-department access (General -> Cardiology); Repeated restricted access failures (5 attempts)
+LOG_10465,2026-11-20 17:08:00,ADM_401,Admin,Administration,PAT_1039,Cardiology,UPDATE_PRESCRIPTION,1,0,5,0,0,0,Normal,17,0,0,4,4,74.6,High,User not part of patient's assigned care team
+LOG_10478,2026-11-17 16:31:00,NUR_203,Nurse,Orthopedics,PAT_1101,Orthopedics,VIEW_LABS,1,1,5,0,0,0,Normal,16,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_10480,2026-11-09 13:05:00,NUR_202,Nurse,Oncology,PAT_1124,Neurology,VIEW_EHR,1,0,8,0,1,1,Off_Hour_Access,13,0,1,2,2,57.7,Medium,Cross-department access (Oncology -> Neurology); Access outside assigned shift hours
+LOG_10485,2026-11-01 18:12:00,NUR_201,Nurse,Cardiology,PAT_1032,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,18,1,0,2,2,35.3,Low,Normal clinical access pattern
+LOG_10489,2026-11-03 14:35:00,DOC_102,Doctor,Oncology,PAT_1012,Oncology,VIEW_EHR,1,1,5,0,0,0,Normal,14,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_10491,2026-11-08 16:18:00,DOC_101,Doctor,Cardiology,PAT_1078,Cardiology,VIEW_EHR,1,1,4,0,0,0,Normal,16,1,0,1,2,28.5,Low,Normal clinical access pattern
+LOG_10492,2026-11-12 02:45:00,NUR_201,Nurse,Cardiology,PAT_1164,Cardiology,VIEW_EHR,1,1,9,0,1,1,Off_Hour_Access,2,0,0,2,2,24.3,Low,Access outside assigned shift hours
+LOG_10501,2026-11-09 10:41:00,ADM_401,Admin,Administration,PAT_1170,Oncology,VIEW_LABS,1,0,4,0,0,0,Normal,10,0,0,4,3,62.7,Medium,User not part of patient's assigned care team
+LOG_10504,2026-11-04 10:25:00,NUR_201,Nurse,Cardiology,PAT_1011,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,10,0,0,2,4,9.2,Low,Normal clinical access pattern
+LOG_10505,2026-11-05 12:31:00,DOC_102,Doctor,Oncology,PAT_1133,Oncology,VIEW_EHR,1,1,31,0,0,1,Bulk_Snooping,12,0,0,1,2,49.4,Medium,High access volume (31 records in 1 hr)
+LOG_10508,2026-11-20 02:01:00,DOC_101,Doctor,Cardiology,PAT_1139,Oncology,VIEW_EHR,1,0,10,0,1,1,Off_Hour_Access,2,0,1,1,2,70.0,High,Cross-department access (Cardiology -> Oncology); Access outside assigned shift hours
+LOG_10510,2026-11-15 13:05:00,DOC_103,Doctor,Neurology,PAT_1200,Neurology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,13,1,0,1,4,67.0,Medium,Normal clinical access pattern
+LOG_10514,2026-11-06 16:11:00,NUR_201,Nurse,Cardiology,PAT_1103,Neurology,VIEW_EHR,1,0,9,0,0,1,Cross_Department_Snooping,16,0,1,2,2,57.7,Medium,Cross-department access (Cardiology -> Neurology)
+LOG_10515,2026-11-12 10:32:00,DOC_103,Doctor,Neurology,PAT_1021,Neurology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,10,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_10518,2026-11-21 08:44:00,DOC_101,Doctor,Cardiology,PAT_1106,Cardiology,VIEW_LABS,1,1,6,0,0,0,Normal,8,1,0,1,3,60.4,Medium,Normal clinical access pattern
+LOG_10521,2026-11-25 10:50:00,NUR_203,Nurse,Orthopedics,PAT_1063,Orthopedics,VIEW_LABS,1,1,6,0,0,0,Normal,10,0,0,2,3,23.4,Low,Normal clinical access pattern
+LOG_10522,2026-11-12 16:00:00,DOC_103,Doctor,Neurology,PAT_1037,Neurology,VIEW_LABS,1,1,2,0,0,0,Normal,16,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_10524,2026-11-14 10:50:00,DOC_103,Doctor,Neurology,PAT_1075,Neurology,VIEW_LABS,1,1,2,0,0,0,Normal,10,1,0,1,3,39.4,Low,Normal clinical access pattern
+LOG_10525,2026-11-25 10:03:00,REC_301,Receptionist,General,PAT_1072,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,10,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_10526,2026-11-24 13:58:00,NUR_203,Nurse,Orthopedics,PAT_1163,Orthopedics,VIEW_LABS,1,1,1,0,0,0,Normal,13,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_10528,2026-11-17 15:49:00,REC_301,Receptionist,General,PAT_1061,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,15,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_10531,2026-11-21 12:29:00,DOC_103,Doctor,Neurology,PAT_1039,Cardiology,VIEW_EHR,1,0,61,1,0,1,Bulk_Snooping,12,1,1,1,2,86.5,High,High access volume (61 records in 1 hr); Cross-department access (Neurology -> Cardiology)
+LOG_10535,2026-11-18 11:16:00,DOC_101,Doctor,Cardiology,PAT_1076,Neurology,VIEW_EHR,1,0,19,1,0,1,Cross_Department_Snooping,11,0,1,1,2,70.0,High,High access volume (19 records in 1 hr); Cross-department access (Cardiology -> Neurology)
+LOG_10538,2026-11-23 03:49:00,NUR_202,Nurse,Oncology,PAT_1188,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,3,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_10539,2026-11-08 11:39:00,DOC_103,Doctor,Neurology,PAT_1145,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,6,10,0,1,Restricted_Probing,11,1,1,1,5,91.8,High,Cross-department access (Neurology -> Cardiology); Repeated restricted access failures (10 attempts)
+LOG_10542,2026-11-15 12:08:00,DOC_102,Doctor,Oncology,PAT_1188,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,12,1,0,1,2,50.5,Medium,Normal clinical access pattern
+LOG_10543,2026-11-12 08:20:00,NUR_201,Nurse,Cardiology,PAT_1132,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,8,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_10544,2026-11-11 14:16:00,DOC_101,Doctor,Cardiology,PAT_1154,Cardiology,VIEW_EHR,1,1,1,0,0,0,Normal,14,0,0,1,2,35.3,Low,Normal clinical access pattern
+LOG_10547,2026-11-03 09:11:00,NUR_203,Nurse,Orthopedics,PAT_1057,Orthopedics,VIEW_LABS,1,1,4,0,0,0,Normal,9,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_10548,2026-11-17 14:14:00,NUR_201,Nurse,Cardiology,PAT_1037,Neurology,VIEW_EHR,1,0,56,0,0,1,Bulk_Snooping,14,0,1,2,2,57.7,Medium,High access volume (56 records in 1 hr); Cross-department access (Cardiology -> Neurology)
+LOG_10549,2026-11-06 11:58:00,NUR_202,Nurse,Oncology,PAT_1028,Orthopedics,VIEW_EHR,1,0,15,1,0,1,Cross_Department_Snooping,11,0,1,2,2,57.7,Medium,High access volume (15 records in 1 hr); Cross-department access (Oncology -> Orthopedics)
+LOG_10553,2026-11-08 10:35:00,ADM_401,Admin,Administration,PAT_1127,Neurology,VIEW_EHR,1,0,6,0,0,0,Normal,10,1,0,4,2,96.1,High,User not part of patient's assigned care team
+LOG_10557,2026-11-04 15:50:00,REC_301,Receptionist,General,PAT_1188,Oncology,VIEW_EHR,1,0,12,0,0,1,Cross_Department_Snooping,15,0,1,3,2,67.7,Medium,Cross-department access (General -> Oncology)
+LOG_10560,2026-11-15 13:54:00,ADM_401,Admin,Administration,PAT_1079,Orthopedics,VIEW_EHR,1,0,1,0,0,0,Normal,13,1,0,4,2,100.0,High,User not part of patient's assigned care team
+LOG_10561,2026-11-18 10:22:00,NUR_203,Nurse,Orthopedics,PAT_1184,Orthopedics,VIEW_EHR,1,1,63,0,0,1,Bulk_Snooping,10,0,0,2,2,24.3,Low,High access volume (63 records in 1 hr)
+LOG_10566,2026-11-07 16:23:00,DOC_102,Doctor,Oncology,PAT_1009,General,VIEW_EHR,1,0,33,0,0,1,Bulk_Snooping,16,1,1,1,2,86.5,High,High access volume (33 records in 1 hr); Cross-department access (Oncology -> General)
+LOG_10568,2026-11-22 10:57:00,DOC_103,Doctor,Neurology,PAT_1138,Neurology,VIEW_EHR,1,1,6,0,0,0,Normal,10,1,0,1,2,57.0,Medium,Normal clinical access pattern
+LOG_10569,2026-11-17 16:31:00,REC_301,Receptionist,General,PAT_1082,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,16,0,0,3,1,31.9,Low,Normal clinical access pattern
+LOG_10570,2026-11-02 12:20:00,DOC_103,Doctor,Neurology,PAT_1068,Neurology,VIEW_EHR,1,1,6,0,0,0,Normal,12,0,0,1,2,49.4,Medium,Normal clinical access pattern
+LOG_10571,2026-11-07 11:03:00,ADM_401,Admin,Administration,PAT_1014,Oncology,VIEW_EHR,1,0,2,0,0,0,Normal,11,1,0,4,2,93.3,High,User not part of patient's assigned care team
+LOG_10572,2026-11-08 15:21:00,REC_301,Receptionist,General,PAT_1004,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,15,1,0,3,1,61.7,Medium,Normal clinical access pattern
+LOG_10575,2026-11-18 10:28:00,DOC_103,Doctor,Neurology,PAT_1127,Neurology,VIEW_EHR,1,1,5,0,0,0,Normal,10,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_10577,2026-11-13 23:40:00,NUR_202,Nurse,Oncology,PAT_1175,Oncology,VIEW_LABS,1,1,3,0,0,0,Normal,23,0,0,2,3,6.9,Low,Normal clinical access pattern
+LOG_10578,2026-11-11 17:20:00,DOC_102,Doctor,Oncology,PAT_1024,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,12,10,0,1,Restricted_Probing,17,0,1,1,5,67.9,Medium,Cross-department access (Oncology -> Cardiology); Repeated restricted access failures (10 attempts)
+LOG_10579,2026-11-19 12:51:00,NUR_201,Nurse,Cardiology,PAT_1097,Neurology,VIEW_EHR,1,0,13,0,0,1,Cross_Department_Snooping,12,0,1,2,2,57.7,Medium,Cross-department access (Cardiology -> Neurology)
+LOG_10581,2026-11-16 14:07:00,DOC_101,Doctor,Cardiology,PAT_1177,General,VIEW_EHR,1,0,13,1,0,1,Cross_Department_Snooping,14,0,1,1,2,70.0,High,Cross-department access (Cardiology -> General)
+LOG_10583,2026-11-05 15:47:00,DOC_103,Doctor,Neurology,PAT_1160,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,15,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_10584,2026-11-12 08:49:00,DOC_103,Doctor,Neurology,PAT_1030,Neurology,VIEW_EHR,1,1,1,0,0,0,Normal,8,0,0,1,2,35.3,Low,Normal clinical access pattern
+LOG_10587,2026-11-24 13:15:00,REC_301,Receptionist,General,PAT_1152,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,13,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10590,2026-11-22 02:20:00,ADM_401,Admin,Administration,PAT_1126,General,VIEW_EHR,1,0,9,0,1,1,Off_Hour_Access,2,1,0,4,2,96.1,High,Access outside assigned shift hours
+LOG_10592,2026-11-20 15:37:00,REC_301,Receptionist,General,PAT_1020,Orthopedics,VIEW_EHR,1,0,19,0,0,1,Cross_Department_Snooping,15,0,1,3,2,67.7,Medium,High access volume (19 records in 1 hr); Cross-department access (General -> Orthopedics)
+LOG_10597,2026-11-10 15:42:00,NUR_201,Nurse,Cardiology,PAT_1044,Orthopedics,VIEW_EHR,1,0,14,1,0,1,Cross_Department_Snooping,15,0,1,2,2,57.7,Medium,Cross-department access (Cardiology -> Orthopedics)
+LOG_10603,2026-11-12 13:01:00,ADM_401,Admin,Administration,PAT_1184,Orthopedics,VIEW_LABS,1,0,5,0,0,0,Normal,13,0,0,4,3,60.0,Medium,User not part of patient's assigned care team
+LOG_10606,2026-11-23 12:01:00,NUR_203,Nurse,Orthopedics,PAT_1035,Orthopedics,VIEW_LABS,1,1,1,0,0,0,Normal,12,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_10612,2026-11-16 15:34:00,DOC_101,Doctor,Cardiology,PAT_1136,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,15,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_10616,2026-11-25 20:17:00,NUR_202,Nurse,Oncology,PAT_1054,Oncology,VIEW_EHR,1,1,4,0,0,0,Normal,20,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_10622,2026-11-21 12:43:00,DOC_102,Doctor,Oncology,PAT_1119,Oncology,VIEW_LABS,1,1,2,0,0,0,Normal,12,1,0,1,3,39.4,Low,Normal clinical access pattern
+LOG_10624,2026-11-20 14:14:00,ADM_401,Admin,Administration,PAT_1059,Cardiology,VIEW_EHR,1,0,20,1,0,1,Cross_Department_Snooping,14,0,0,4,2,74.3,High,High access volume (20 records in 1 hr)
+LOG_10626,2026-11-04 16:37:00,ADM_401,Admin,Administration,PAT_1196,Cardiology,VIEW_EHR,1,0,1,0,0,0,Normal,16,0,0,4,2,85.6,High,User not part of patient's assigned care team
+LOG_10629,2026-11-10 15:26:00,ADM_401,Admin,Administration,PAT_1034,Oncology,VIEW_LABS,1,0,6,0,0,0,Normal,15,0,0,4,3,74.2,High,User not part of patient's assigned care team
+LOG_10630,2026-11-16 10:33:00,DOC_101,Doctor,Cardiology,PAT_1169,Cardiology,VIEW_LABS,1,1,6,0,0,0,Normal,10,0,0,1,3,37.0,Low,Normal clinical access pattern
+LOG_10631,2026-11-10 16:57:00,ADM_401,Admin,Administration,PAT_1034,Oncology,VIEW_EHR,1,0,50,0,0,1,Bulk_Snooping,16,0,0,4,2,74.3,High,High access volume (50 records in 1 hr)
+LOG_10632,2026-11-01 17:35:00,ADM_401,Admin,Administration,PAT_1005,Orthopedics,UPDATE_PRESCRIPTION,1,0,1,0,0,0,Normal,17,1,0,4,4,98.4,High,User not part of patient's assigned care team
+LOG_10633,2026-11-23 17:43:00,DOC_102,Doctor,Oncology,PAT_1155,Oncology,VIEW_LABS,1,1,3,0,0,0,Normal,17,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_10636,2026-11-14 11:32:00,NUR_203,Nurse,Orthopedics,PAT_1055,Orthopedics,VIEW_EHR,1,1,50,1,0,1,Bulk_Snooping,11,1,0,2,2,56.1,Medium,High access volume (50 records in 1 hr)
+LOG_10637,2026-11-26 15:24:00,DOC_101,Doctor,Cardiology,PAT_1135,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,6,9,0,1,Restricted_Probing,15,0,1,1,5,67.9,Medium,Cross-department access (Cardiology -> General); Repeated restricted access failures (9 attempts)
+LOG_10639,2026-11-16 08:26:00,REC_301,Receptionist,General,PAT_1019,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,8,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10643,2026-11-05 11:07:00,NUR_201,Nurse,Cardiology,PAT_1134,General,VIEW_EHR,1,0,44,0,0,1,Bulk_Snooping,11,0,1,2,2,57.7,Medium,High access volume (44 records in 1 hr); Cross-department access (Cardiology -> General)
+LOG_10644,2026-11-23 02:31:00,NUR_201,Nurse,Cardiology,PAT_1020,Orthopedics,VIEW_EHR,1,0,6,0,1,1,Off_Hour_Access,2,0,1,2,2,57.7,Medium,Cross-department access (Cardiology -> Orthopedics); Access outside assigned shift hours
+LOG_10645,2026-11-01 16:01:00,REC_301,Receptionist,General,PAT_1161,Neurology,VIEW_EHR,1,0,62,0,0,1,Bulk_Snooping,16,1,1,3,2,89.7,High,High access volume (62 records in 1 hr); Cross-department access (General -> Neurology)
+LOG_10647,2026-11-26 13:07:00,DOC_103,Doctor,Neurology,PAT_1023,Neurology,VIEW_EHR,1,1,4,0,0,0,Normal,13,0,0,1,2,22.2,Low,Normal clinical access pattern
+LOG_10650,2026-11-19 17:41:00,NUR_201,Nurse,Cardiology,PAT_1106,Cardiology,VIEW_LABS,1,1,5,0,0,0,Normal,17,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_10653,2026-11-11 13:09:00,DOC_101,Doctor,Cardiology,PAT_1186,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,13,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_10657,2026-11-25 02:37:00,NUR_201,Nurse,Cardiology,PAT_1105,Cardiology,VIEW_EHR,1,1,15,0,1,1,Off_Hour_Access,2,0,0,2,2,24.3,Low,High access volume (15 records in 1 hr); Access outside assigned shift hours
+LOG_10660,2026-11-17 13:39:00,DOC_101,Doctor,Cardiology,PAT_1059,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,13,0,0,1,4,40.1,Medium,Normal clinical access pattern
+LOG_10666,2026-11-10 15:00:00,NUR_201,Nurse,Cardiology,PAT_1052,Cardiology,VIEW_LABS,1,1,4,0,0,0,Normal,15,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_10674,2026-11-11 14:56:00,DOC_102,Doctor,Oncology,PAT_1041,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,14,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_10679,2026-11-19 11:51:00,DOC_103,Doctor,Neurology,PAT_1008,General,VIEW_EHR,1,0,17,0,0,1,Cross_Department_Snooping,11,0,1,1,2,70.0,High,High access volume (17 records in 1 hr); Cross-department access (Neurology -> General)
+LOG_10681,2026-11-22 13:26:00,DOC_102,Doctor,Oncology,PAT_1190,Oncology,VIEW_EHR,1,1,4,0,0,0,Normal,13,1,0,1,2,28.5,Low,Normal clinical access pattern
+LOG_10683,2026-11-14 16:21:00,DOC_103,Doctor,Neurology,PAT_1062,Neurology,VIEW_LABS,1,1,2,0,0,0,Normal,16,1,0,1,3,39.4,Low,Normal clinical access pattern
+LOG_10687,2026-11-26 15:01:00,REC_301,Receptionist,General,PAT_1048,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,15,0,0,3,1,31.9,Low,Normal clinical access pattern
+LOG_10698,2026-11-11 16:28:00,DOC_102,Doctor,Oncology,PAT_1070,Oncology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,16,0,0,1,4,29.7,Low,Normal clinical access pattern
+LOG_10700,2026-11-23 15:07:00,NUR_202,Nurse,Oncology,PAT_1107,Neurology,VIEW_EHR,1,0,20,1,0,1,Cross_Department_Snooping,15,0,1,2,2,57.7,Medium,High access volume (20 records in 1 hr); Cross-department access (Oncology -> Neurology)
+LOG_10701,2026-11-20 14:08:00,REC_301,Receptionist,General,PAT_1190,Oncology,VIEW_EHR,1,0,30,1,0,1,Bulk_Snooping,14,0,1,3,2,67.7,Medium,High access volume (30 records in 1 hr); Cross-department access (General -> Oncology)
+LOG_10702,2026-11-21 08:15:00,NUR_201,Nurse,Cardiology,PAT_1078,Cardiology,VIEW_LABS,1,1,5,0,0,0,Normal,8,1,0,2,3,48.7,Medium,Normal clinical access pattern
+LOG_10703,2026-11-07 13:05:00,DOC_102,Doctor,Oncology,PAT_1009,General,VIEW_EHR,1,0,10,0,0,1,Cross_Department_Snooping,13,1,1,1,2,86.5,High,Cross-department access (Oncology -> General)
+LOG_10705,2026-11-15 10:05:00,ADM_401,Admin,Administration,PAT_1125,Cardiology,VIEW_LABS,1,0,6,0,0,0,Normal,10,1,0,4,3,96.8,High,User not part of patient's assigned care team
+LOG_10710,2026-11-10 14:38:00,ADM_401,Admin,Administration,PAT_1044,Orthopedics,VIEW_LABS,1,0,2,0,0,0,Normal,14,0,0,4,3,61.0,Medium,User not part of patient's assigned care team
+LOG_10711,2026-11-19 18:32:00,NUR_201,Nurse,Cardiology,PAT_1032,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,18,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_10713,2026-11-04 10:16:00,DOC_103,Doctor,Neurology,PAT_1076,Neurology,VIEW_EHR,1,1,2,0,0,0,Normal,10,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_10717,2026-11-16 05:15:00,NUR_202,Nurse,Oncology,PAT_1170,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,5,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_10718,2026-11-22 16:26:00,ADM_401,Admin,Administration,PAT_1105,Cardiology,VIEW_LABS,1,0,4,0,0,0,Normal,16,1,0,4,3,86.7,High,User not part of patient's assigned care team
+LOG_10719,2026-11-15 11:56:00,DOC_103,Doctor,Neurology,PAT_1140,Neurology,VIEW_LABS,1,1,5,0,0,0,Normal,11,1,0,1,3,44.9,Medium,Normal clinical access pattern
+LOG_10720,2026-11-18 11:14:00,NUR_201,Nurse,Cardiology,PAT_1078,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,11,0,0,2,4,9.2,Low,Normal clinical access pattern
+LOG_10723,2026-11-08 11:05:00,NUR_203,Nurse,Orthopedics,PAT_1184,Orthopedics,VIEW_EHR,1,1,4,0,0,0,Normal,11,1,0,2,2,37.8,Low,Normal clinical access pattern
+LOG_10724,2026-11-10 11:30:00,DOC_101,Doctor,Cardiology,PAT_1052,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,11,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_10725,2026-11-25 14:53:00,NUR_201,Nurse,Cardiology,PAT_1174,Cardiology,VIEW_EHR,1,1,6,0,0,0,Normal,14,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_10726,2026-11-01 17:03:00,DOC_102,Doctor,Oncology,PAT_1155,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,17,1,0,1,4,57.6,Medium,Normal clinical access pattern
+LOG_10731,2026-11-08 19:35:00,NUR_202,Nurse,Oncology,PAT_1181,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,19,1,0,2,4,58.4,Medium,Normal clinical access pattern
+LOG_10733,2026-11-14 10:09:00,REC_301,Receptionist,General,PAT_1042,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,10,1,0,3,1,54.3,Medium,Normal clinical access pattern
+LOG_10734,2026-11-06 13:04:00,DOC_102,Doctor,Oncology,PAT_1131,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,13,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_10736,2026-11-15 10:30:00,ADM_401,Admin,Administration,PAT_1044,Orthopedics,VIEW_LABS,1,0,5,0,0,0,Normal,10,1,0,4,3,89.1,High,User not part of patient's assigned care team
+LOG_10737,2026-11-10 17:39:00,NUR_203,Nurse,Orthopedics,PAT_1028,Orthopedics,VIEW_EHR,1,1,1,0,0,0,Normal,17,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_10741,2026-11-10 14:09:00,NUR_201,Nurse,Cardiology,PAT_1026,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,14,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_10759,2026-11-03 12:57:00,NUR_203,Nurse,Orthopedics,PAT_1104,Orthopedics,VIEW_LABS,1,1,4,0,0,0,Normal,12,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_10761,2026-11-19 09:24:00,NUR_201,Nurse,Cardiology,PAT_1186,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,9,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_10762,2026-11-21 14:19:00,ADM_401,Admin,Administration,PAT_1137,General,UPDATE_PRESCRIPTION,1,0,3,0,0,0,Normal,14,1,0,4,4,92.2,High,User not part of patient's assigned care team
+LOG_10763,2026-11-09 15:37:00,NUR_201,Nurse,Cardiology,PAT_1006,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,15,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_10764,2026-11-12 15:17:00,DOC_101,Doctor,Cardiology,PAT_1106,Cardiology,VIEW_EHR,1,1,64,1,0,1,Bulk_Snooping,15,0,0,1,2,49.4,Medium,High access volume (64 records in 1 hr)
+LOG_10765,2026-11-13 18:52:00,NUR_201,Nurse,Cardiology,PAT_1001,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,18,0,0,2,4,43.4,Medium,Normal clinical access pattern
+LOG_10766,2026-11-09 13:07:00,NUR_203,Nurse,Orthopedics,PAT_1200,Neurology,VIEW_EHR,1,0,20,0,0,1,Cross_Department_Snooping,13,0,1,2,2,57.7,Medium,High access volume (20 records in 1 hr); Cross-department access (Orthopedics -> Neurology)
+LOG_10767,2026-11-16 18:49:00,NUR_201,Nurse,Cardiology,PAT_1067,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,18,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_10769,2026-11-21 13:38:00,ADM_401,Admin,Administration,PAT_1117,Orthopedics,VIEW_LABS,1,0,1,0,0,0,Normal,13,1,0,4,3,93.4,High,User not part of patient's assigned care team
+LOG_10770,2026-11-21 09:28:00,DOC_103,Doctor,Neurology,PAT_1107,Neurology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,9,1,0,1,4,65.2,Medium,Normal clinical access pattern
+LOG_10776,2026-11-09 13:27:00,DOC_102,Doctor,Oncology,PAT_1078,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,6,8,0,1,Restricted_Probing,13,0,1,1,5,67.9,Medium,Cross-department access (Oncology -> Cardiology); Repeated restricted access failures (8 attempts)
+LOG_10777,2026-11-23 03:38:00,NUR_202,Nurse,Oncology,PAT_1051,Oncology,VIEW_LABS,1,1,1,0,0,0,Normal,3,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_10779,2026-11-07 18:44:00,DOC_102,Doctor,Oncology,PAT_1081,Oncology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,18,1,0,1,4,65.2,Medium,Normal clinical access pattern
+LOG_10780,2026-11-18 16:37:00,DOC_102,Doctor,Oncology,PAT_1110,Oncology,VIEW_LABS,1,1,6,0,0,0,Normal,16,0,0,1,3,37.0,Low,Normal clinical access pattern
+LOG_10783,2026-11-08 12:09:00,ADM_401,Admin,Administration,PAT_1121,Orthopedics,VIEW_LABS,1,0,3,0,0,0,Normal,12,1,0,4,3,86.1,High,User not part of patient's assigned care team
+LOG_10784,2026-11-26 17:41:00,DOC_101,Doctor,Cardiology,PAT_1132,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,17,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_10790,2026-11-26 11:04:00,NUR_203,Nurse,Orthopedics,PAT_1101,Orthopedics,VIEW_LABS,1,1,5,0,0,0,Normal,11,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_10791,2026-11-18 14:33:00,NUR_201,Nurse,Cardiology,PAT_1021,Neurology,VIEW_EHR,1,0,12,0,0,1,Cross_Department_Snooping,14,0,1,2,2,57.7,Medium,Cross-department access (Cardiology -> Neurology)
+LOG_10801,2026-11-23 16:36:00,REC_301,Receptionist,General,PAT_1082,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,16,0,0,3,1,39.0,Low,Normal clinical access pattern
+LOG_10804,2026-11-14 14:40:00,DOC_102,Doctor,Oncology,PAT_1108,Cardiology,VIEW_EHR,1,0,34,1,0,1,Bulk_Snooping,14,1,1,1,2,86.5,High,High access volume (34 records in 1 hr); Cross-department access (Oncology -> Cardiology)
+LOG_10808,2026-11-24 23:01:00,NUR_202,Nurse,Oncology,PAT_1172,Oncology,VIEW_LABS,1,1,3,0,0,0,Normal,23,0,0,2,3,6.9,Low,Normal clinical access pattern
+LOG_10809,2026-11-16 15:19:00,DOC_101,Doctor,Cardiology,PAT_1196,Cardiology,VIEW_EHR,1,1,4,0,0,0,Normal,15,0,0,1,2,22.2,Low,Normal clinical access pattern
+LOG_10812,2026-11-23 13:25:00,ADM_401,Admin,Administration,PAT_1089,General,VIEW_LABS,1,0,2,0,0,0,Normal,13,0,0,4,3,61.0,Medium,User not part of patient's assigned care team
+LOG_10814,2026-11-02 13:26:00,ADM_401,Admin,Administration,PAT_1092,General,VIEW_EHR,1,0,65,0,0,1,Bulk_Snooping,13,0,0,4,2,74.3,High,High access volume (65 records in 1 hr)
+LOG_10820,2026-11-18 14:05:00,NUR_202,Nurse,Oncology,PAT_1020,Orthopedics,VIEW_RESTRICTED_DIAGNOSIS,0,0,7,4,0,1,Restricted_Probing,14,0,1,2,5,63.5,Medium,Cross-department access (Oncology -> Orthopedics); Repeated restricted access failures (4 attempts)
+LOG_10825,2026-11-26 22:09:00,NUR_202,Nurse,Oncology,PAT_1077,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,22,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_10827,2026-11-13 15:50:00,DOC_101,Doctor,Cardiology,PAT_1136,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,15,0,0,1,4,29.7,Low,Normal clinical access pattern
+LOG_10832,2026-11-20 08:46:00,NUR_203,Nurse,Orthopedics,PAT_1016,Orthopedics,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,8,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_10833,2026-11-15 17:17:00,NUR_203,Nurse,Orthopedics,PAT_1057,Orthopedics,VIEW_LABS,1,1,1,0,0,0,Normal,17,1,0,2,3,47.9,Medium,Normal clinical access pattern
+LOG_10834,2026-11-19 16:05:00,DOC_101,Doctor,Cardiology,PAT_1027,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,16,0,0,1,4,40.1,Medium,Normal clinical access pattern
+LOG_10836,2026-11-12 10:43:00,ADM_401,Admin,Administration,PAT_1061,General,UPDATE_PRESCRIPTION,1,0,5,0,0,0,Normal,10,0,0,4,4,74.6,High,User not part of patient's assigned care team
+LOG_10842,2026-11-14 15:09:00,NUR_202,Nurse,Oncology,PAT_1043,Neurology,VIEW_EHR,1,0,44,0,0,1,Bulk_Snooping,15,1,1,2,2,84.8,High,High access volume (44 records in 1 hr); Cross-department access (Oncology -> Neurology)
+LOG_10844,2026-11-21 15:05:00,DOC_103,Doctor,Neurology,PAT_1159,Neurology,VIEW_LABS,1,1,5,0,0,0,Normal,15,1,0,1,3,44.9,Medium,Normal clinical access pattern
+LOG_10847,2026-11-06 10:58:00,DOC_102,Doctor,Oncology,PAT_1034,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,10,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_10849,2026-11-25 04:38:00,NUR_202,Nurse,Oncology,PAT_1100,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,4,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_10852,2026-11-20 17:10:00,ADM_401,Admin,Administration,PAT_1071,Oncology,VIEW_EHR,1,0,5,0,0,0,Normal,17,0,0,4,2,63.8,Medium,User not part of patient's assigned care team
+LOG_10854,2026-11-18 18:03:00,NUR_201,Nurse,Cardiology,PAT_1078,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,18,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_10855,2026-11-21 09:29:00,DOC_102,Doctor,Oncology,PAT_1109,Oncology,VIEW_LABS,1,1,3,0,0,0,Normal,9,1,0,1,3,29.8,Low,Normal clinical access pattern
+LOG_10859,2026-11-05 15:09:00,DOC_101,Doctor,Cardiology,PAT_1156,Cardiology,VIEW_LABS,1,1,2,0,0,0,Normal,15,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_10861,2026-11-13 08:47:00,DOC_103,Doctor,Neurology,PAT_1149,Neurology,VIEW_LABS,1,1,2,0,0,0,Normal,8,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_10862,2026-11-14 10:04:00,DOC_101,Doctor,Cardiology,PAT_1039,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,10,1,0,1,4,55.7,Medium,Normal clinical access pattern
+LOG_10865,2026-11-05 08:05:00,REC_301,Receptionist,General,PAT_1019,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,8,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10867,2026-11-13 02:44:00,REC_301,Receptionist,General,PAT_1073,General,VIEW_EHR,1,1,15,0,1,1,Off_Hour_Access,2,0,0,3,2,42.6,Medium,High access volume (15 records in 1 hr); Access outside assigned shift hours
+LOG_10869,2026-11-04 02:55:00,ADM_401,Admin,Administration,PAT_1033,Oncology,VIEW_EHR,1,0,10,0,1,1,Off_Hour_Access,2,0,0,4,2,74.3,High,Access outside assigned shift hours
+LOG_10872,2026-11-08 02:57:00,DOC_102,Doctor,Oncology,PAT_1030,Neurology,VIEW_EHR,1,0,5,0,1,1,Off_Hour_Access,2,1,1,1,2,72.8,High,Cross-department access (Oncology -> Neurology); Access outside assigned shift hours
+LOG_10873,2026-11-15 11:50:00,DOC_102,Doctor,Oncology,PAT_1191,Oncology,VIEW_EHR,1,1,4,0,0,0,Normal,11,1,0,1,2,28.5,Low,Normal clinical access pattern
+LOG_10878,2026-11-21 10:43:00,NUR_201,Nurse,Cardiology,PAT_1064,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,10,1,0,2,2,32.5,Low,Normal clinical access pattern
+LOG_10879,2026-11-14 17:48:00,NUR_201,Nurse,Cardiology,PAT_1115,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,17,1,0,2,4,63.5,Medium,Normal clinical access pattern
+LOG_10880,2026-11-21 13:55:00,DOC_102,Doctor,Oncology,PAT_1119,Oncology,VIEW_LABS,1,1,6,0,0,0,Normal,13,1,0,1,3,60.4,Medium,Normal clinical access pattern
+LOG_10883,2026-11-22 15:46:00,REC_301,Receptionist,General,PAT_1073,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,15,1,0,3,1,74.9,High,Normal clinical access pattern
+LOG_10884,2026-11-01 09:03:00,NUR_201,Nurse,Cardiology,PAT_1096,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,9,1,0,2,3,47.9,Medium,Normal clinical access pattern
+LOG_10885,2026-11-26 12:57:00,ADM_401,Admin,Administration,PAT_1042,General,VIEW_EHR,1,0,12,0,0,1,Cross_Department_Snooping,12,0,0,4,2,74.3,High,User not part of patient's assigned care team
+LOG_10887,2026-11-01 15:09:00,NUR_203,Nurse,Orthopedics,PAT_1189,Orthopedics,VIEW_EHR,1,1,6,0,0,0,Normal,15,1,0,2,2,56.1,Medium,Normal clinical access pattern
+LOG_10890,2026-11-22 11:41:00,NUR_201,Nurse,Cardiology,PAT_1024,Cardiology,VIEW_LABS,1,1,3,0,0,0,Normal,11,1,0,2,3,40.2,Medium,Normal clinical access pattern
+LOG_10891,2026-11-04 07:38:00,NUR_201,Nurse,Cardiology,PAT_1027,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,7,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_10894,2026-11-18 08:00:00,REC_301,Receptionist,General,PAT_1048,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,8,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_10895,2026-11-16 12:02:00,NUR_201,Nurse,Cardiology,PAT_1064,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,12,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_10902,2026-11-17 14:27:00,NUR_203,Nurse,Orthopedics,PAT_1152,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,11,6,0,1,Restricted_Probing,14,0,1,2,5,63.5,Medium,Cross-department access (Orthopedics -> General); Repeated restricted access failures (6 attempts)
+LOG_10905,2026-11-04 16:11:00,NUR_203,Nurse,Orthopedics,PAT_1020,Orthopedics,VIEW_RESTRICTED_DIAGNOSIS,0,1,10,6,0,1,Restricted_Probing,16,0,0,2,5,34.5,Low,Repeated restricted access failures (6 attempts)
+LOG_10906,2026-11-07 02:28:00,NUR_201,Nurse,Cardiology,PAT_1065,Neurology,VIEW_EHR,1,0,12,0,1,1,Off_Hour_Access,2,1,1,2,2,84.8,High,Cross-department access (Cardiology -> Neurology); Access outside assigned shift hours
+LOG_10908,2026-11-10 10:08:00,REC_301,Receptionist,General,PAT_1048,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,10,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_10911,2026-11-23 14:59:00,NUR_203,Nurse,Orthopedics,PAT_1187,Cardiology,VIEW_EHR,1,0,12,0,0,1,Cross_Department_Snooping,14,0,1,2,2,57.7,Medium,Cross-department access (Orthopedics -> Cardiology)
+LOG_10915,2026-11-20 09:32:00,ADM_401,Admin,Administration,PAT_1124,Neurology,VIEW_EHR,1,0,4,0,0,0,Normal,9,0,0,4,2,58.2,Medium,User not part of patient's assigned care team
+LOG_10916,2026-11-07 17:17:00,ADM_401,Admin,Administration,PAT_1055,Orthopedics,VIEW_LABS,1,0,6,0,0,0,Normal,17,1,0,4,3,96.8,High,User not part of patient's assigned care team
+LOG_10919,2026-11-19 02:14:00,REC_301,Receptionist,General,PAT_1021,Neurology,VIEW_EHR,1,0,9,0,1,1,Off_Hour_Access,2,0,1,3,2,67.7,Medium,Cross-department access (General -> Neurology); Access outside assigned shift hours
+LOG_10922,2026-11-18 08:32:00,REC_301,Receptionist,General,PAT_1134,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,8,0,0,3,1,37.4,Low,Normal clinical access pattern
+LOG_10925,2026-11-21 09:16:00,NUR_202,Nurse,Oncology,PAT_1001,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,9,7,0,1,Restricted_Probing,9,1,1,2,5,88.7,High,Cross-department access (Oncology -> Cardiology); Repeated restricted access failures (7 attempts)
+LOG_10926,2026-11-25 16:56:00,REC_301,Receptionist,General,PAT_1047,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,16,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_10927,2026-11-04 15:29:00,DOC_101,Doctor,Cardiology,PAT_1154,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,15,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_10929,2026-11-02 13:11:00,REC_301,Receptionist,General,PAT_1015,Neurology,VIEW_RESTRICTED_DIAGNOSIS,0,0,10,7,0,1,Restricted_Probing,13,0,1,3,5,74.5,High,Cross-department access (General -> Neurology); Repeated restricted access failures (7 attempts)
+LOG_10930,2026-11-24 05:54:00,NUR_202,Nurse,Oncology,PAT_1098,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,5,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_10932,2026-11-16 14:28:00,ADM_401,Admin,Administration,PAT_1030,Neurology,VIEW_LABS,1,0,4,0,0,0,Normal,14,0,0,4,3,62.7,Medium,User not part of patient's assigned care team
+LOG_10933,2026-11-04 14:37:00,REC_301,Receptionist,General,PAT_1039,Cardiology,VIEW_EHR,1,0,10,1,0,1,Cross_Department_Snooping,14,0,1,3,2,67.7,Medium,Cross-department access (General -> Cardiology)
+LOG_10935,2026-11-22 23:13:00,NUR_202,Nurse,Oncology,PAT_1012,Oncology,VIEW_LABS,1,1,5,0,0,0,Normal,23,1,0,2,3,48.7,Medium,Normal clinical access pattern
+LOG_10938,2026-11-20 13:15:00,NUR_203,Nurse,Orthopedics,PAT_1117,Orthopedics,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,13,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_10945,2026-11-21 02:07:00,REC_301,Receptionist,General,PAT_1115,Cardiology,VIEW_EHR,1,0,15,0,1,1,Off_Hour_Access,2,1,1,3,2,89.7,High,High access volume (15 records in 1 hr); Cross-department access (General -> Cardiology); Access outside assigned shift hours
+LOG_10946,2026-11-26 12:03:00,DOC_101,Doctor,Cardiology,PAT_1001,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,4,4,0,1,Restricted_Probing,12,0,0,1,5,13.5,Low,Repeated restricted access failures (4 attempts)
+LOG_10947,2026-11-20 10:52:00,NUR_203,Nurse,Orthopedics,PAT_1027,Cardiology,VIEW_EHR,1,0,39,0,0,1,Bulk_Snooping,10,0,1,2,2,57.7,Medium,High access volume (39 records in 1 hr); Cross-department access (Orthopedics -> Cardiology)
+LOG_10949,2026-11-06 02:48:00,DOC_102,Doctor,Oncology,PAT_1187,Cardiology,VIEW_EHR,1,0,11,0,1,1,Off_Hour_Access,2,0,1,1,2,70.0,High,Cross-department access (Oncology -> Cardiology); Access outside assigned shift hours
+LOG_10953,2026-11-14 15:36:00,DOC_103,Doctor,Neurology,PAT_1166,Neurology,VIEW_EHR,1,1,5,0,0,0,Normal,15,1,0,1,2,36.3,Low,Normal clinical access pattern
+LOG_10955,2026-11-16 05:27:00,NUR_202,Nurse,Oncology,PAT_1180,Oncology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,5,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_10956,2026-11-05 11:49:00,DOC_102,Doctor,Oncology,PAT_1100,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,11,0,0,1,4,23.2,Low,Normal clinical access pattern
+LOG_10958,2026-11-13 14:25:00,NUR_201,Nurse,Cardiology,PAT_1196,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,14,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_10959,2026-11-05 13:37:00,NUR_202,Nurse,Oncology,PAT_1179,Oncology,VIEW_EHR,1,1,10,0,1,1,Off_Hour_Access,13,0,0,2,2,24.3,Low,Access outside assigned shift hours
+LOG_10963,2026-11-19 13:12:00,NUR_203,Nurse,Orthopedics,PAT_1184,Orthopedics,VIEW_EHR,1,1,4,0,0,0,Normal,13,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_10966,2026-11-08 16:09:00,NUR_201,Nurse,Cardiology,PAT_1115,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,16,1,0,2,4,51.0,Medium,Normal clinical access pattern
+LOG_10969,2026-11-20 11:20:00,NUR_203,Nurse,Orthopedics,PAT_1150,Orthopedics,VIEW_LABS,1,1,1,0,0,0,Normal,11,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_10973,2026-11-10 15:14:00,DOC_102,Doctor,Oncology,PAT_1012,Oncology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,15,0,0,1,4,29.7,Low,Normal clinical access pattern
+LOG_10974,2026-11-06 13:15:00,DOC_102,Doctor,Oncology,PAT_1083,General,VIEW_EHR,1,0,36,1,0,1,Bulk_Snooping,13,0,1,1,2,70.0,High,High access volume (36 records in 1 hr); Cross-department access (Oncology -> General)
+LOG_10975,2026-11-13 13:11:00,DOC_103,Doctor,Neurology,PAT_1127,Neurology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,13,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_10978,2026-11-17 16:54:00,ADM_401,Admin,Administration,PAT_1149,Neurology,VIEW_EHR,1,0,27,1,0,1,Bulk_Snooping,16,0,0,4,2,74.3,High,High access volume (27 records in 1 hr)
+LOG_10981,2026-11-17 12:29:00,DOC_101,Doctor,Cardiology,PAT_1186,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,12,0,0,1,3,20.7,Low,Normal clinical access pattern
+LOG_10982,2026-11-26 11:24:00,NUR_203,Nurse,Orthopedics,PAT_1028,Orthopedics,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,11,0,0,2,4,22.2,Low,Normal clinical access pattern
+LOG_10983,2026-11-19 08:59:00,NUR_201,Nurse,Cardiology,PAT_1176,Cardiology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,8,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_10985,2026-11-17 14:22:00,REC_301,Receptionist,General,PAT_1072,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,14,0,0,3,1,37.4,Low,Normal clinical access pattern
+LOG_10988,2026-11-09 13:59:00,NUR_201,Nurse,Cardiology,PAT_1148,Cardiology,VIEW_LABS,1,1,5,0,0,0,Normal,13,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_10994,2026-11-25 02:13:00,NUR_203,Nurse,Orthopedics,PAT_1016,Orthopedics,VIEW_EHR,1,1,7,0,1,1,Off_Hour_Access,2,0,0,2,2,24.3,Low,Access outside assigned shift hours
+LOG_10996,2026-11-03 13:35:00,NUR_201,Nurse,Cardiology,PAT_1074,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,5,6,0,1,Restricted_Probing,13,0,0,2,5,22.2,Low,Repeated restricted access failures (6 attempts)
+LOG_10998,2026-11-16 10:09:00,DOC_102,Doctor,Oncology,PAT_1180,Oncology,VIEW_LABS,1,1,6,0,0,0,Normal,10,0,0,1,3,37.0,Low,Normal clinical access pattern
+LOG_11002,2026-11-26 11:56:00,ADM_401,Admin,Administration,PAT_1127,Neurology,VIEW_LABS,1,0,2,0,0,0,Normal,11,0,0,4,3,61.0,Medium,User not part of patient's assigned care team
+LOG_11003,2026-11-12 09:55:00,DOC_101,Doctor,Cardiology,PAT_1162,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,9,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_11004,2026-11-21 09:37:00,NUR_203,Nurse,Orthopedics,PAT_1121,Orthopedics,VIEW_LABS,1,1,3,0,0,0,Normal,9,1,0,2,3,40.2,Medium,Normal clinical access pattern
+LOG_11009,2026-11-10 13:26:00,DOC_103,Doctor,Neurology,PAT_1200,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,13,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_11018,2026-11-16 20:19:00,NUR_202,Nurse,Oncology,PAT_1034,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,20,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_11020,2026-11-17 13:00:00,NUR_203,Nurse,Orthopedics,PAT_1016,Orthopedics,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,13,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_11026,2026-11-15 13:41:00,DOC_101,Doctor,Cardiology,PAT_1088,Neurology,VIEW_EHR,1,0,9,0,0,1,Cross_Department_Snooping,13,1,1,1,2,86.5,High,Cross-department access (Cardiology -> Neurology)
+LOG_11028,2026-11-10 09:40:00,DOC_103,Doctor,Neurology,PAT_1111,Neurology,VIEW_LABS,1,1,1,0,0,0,Normal,9,0,0,1,3,20.7,Low,Normal clinical access pattern
+LOG_11030,2026-11-14 16:10:00,ADM_401,Admin,Administration,PAT_1147,Oncology,VIEW_EHR,1,0,17,1,0,1,Cross_Department_Snooping,16,1,0,4,2,96.1,High,High access volume (17 records in 1 hr)
+LOG_11036,2026-11-03 09:50:00,ADM_401,Admin,Administration,PAT_1043,Neurology,VIEW_EHR,1,0,3,0,0,0,Normal,9,0,0,4,2,60.0,Medium,User not part of patient's assigned care team
+LOG_11037,2026-11-21 09:14:00,DOC_103,Doctor,Neurology,PAT_1111,Neurology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,9,1,0,1,4,57.6,Medium,Normal clinical access pattern
+LOG_11038,2026-11-02 12:19:00,ADM_401,Admin,Administration,PAT_1070,Oncology,VIEW_EHR,1,0,62,1,0,1,Bulk_Snooping,12,0,0,4,2,74.3,High,High access volume (62 records in 1 hr)
+LOG_11039,2026-11-09 12:29:00,DOC_102,Doctor,Oncology,PAT_1041,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,12,0,0,1,4,23.2,Low,Normal clinical access pattern
+LOG_11045,2026-11-23 09:33:00,ADM_401,Admin,Administration,PAT_1060,Cardiology,VIEW_EHR,1,0,4,0,0,0,Normal,9,0,0,4,2,58.2,Medium,User not part of patient's assigned care team
+LOG_11055,2026-11-21 14:31:00,DOC_102,Doctor,Oncology,PAT_1005,Orthopedics,VIEW_EHR,1,0,51,0,0,1,Bulk_Snooping,14,1,1,1,2,86.5,High,High access volume (51 records in 1 hr); Cross-department access (Oncology -> Orthopedics)
+LOG_11056,2026-11-01 15:40:00,REC_301,Receptionist,General,PAT_1191,Oncology,VIEW_EHR,1,0,33,1,0,1,Bulk_Snooping,15,1,1,3,2,89.7,High,High access volume (33 records in 1 hr); Cross-department access (General -> Oncology)
+LOG_11061,2026-11-24 12:11:00,DOC_102,Doctor,Oncology,PAT_1015,Neurology,VIEW_RESTRICTED_DIAGNOSIS,0,0,4,7,0,1,Restricted_Probing,12,0,1,1,5,41.2,Medium,Cross-department access (Oncology -> Neurology); Repeated restricted access failures (7 attempts)
+LOG_11064,2026-11-18 09:00:00,DOC_102,Doctor,Oncology,PAT_1139,Oncology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,9,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_11067,2026-11-15 09:39:00,NUR_203,Nurse,Orthopedics,PAT_1167,Orthopedics,VIEW_LABS,1,1,6,0,0,0,Normal,9,1,0,2,3,56.4,Medium,Normal clinical access pattern
+LOG_11068,2026-11-13 14:24:00,DOC_101,Doctor,Cardiology,PAT_1026,Cardiology,VIEW_LABS,1,1,4,0,0,0,Normal,14,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_11069,2026-11-14 14:20:00,ADM_401,Admin,Administration,PAT_1090,Oncology,VIEW_LABS,1,0,1,0,0,0,Normal,14,1,0,4,3,93.4,High,User not part of patient's assigned care team
+LOG_11070,2026-11-20 17:01:00,ADM_401,Admin,Administration,PAT_1033,Oncology,UPDATE_PRESCRIPTION,1,0,5,0,0,0,Normal,17,0,0,4,4,74.6,High,User not part of patient's assigned care team
+LOG_11072,2026-11-04 13:19:00,REC_301,Receptionist,General,PAT_1177,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,13,0,0,3,1,37.4,Low,Normal clinical access pattern
+LOG_11073,2026-11-20 15:12:00,NUR_203,Nurse,Orthopedics,PAT_1033,Oncology,VIEW_EHR,1,0,14,1,0,1,Cross_Department_Snooping,15,0,1,2,2,57.7,Medium,Cross-department access (Orthopedics -> Oncology)
+LOG_11074,2026-11-07 23:14:00,NUR_202,Nurse,Oncology,PAT_1041,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,23,1,0,2,4,58.4,Medium,Normal clinical access pattern
+LOG_11075,2026-11-08 14:17:00,ADM_401,Admin,Administration,PAT_1083,General,VIEW_EHR,1,0,5,0,0,0,Normal,14,1,0,4,2,89.3,High,User not part of patient's assigned care team
+LOG_11085,2026-11-22 09:57:00,ADM_401,Admin,Administration,PAT_1066,Oncology,UPDATE_PRESCRIPTION,1,0,3,0,0,0,Normal,9,1,0,4,4,92.2,High,User not part of patient's assigned care team
+LOG_11086,2026-11-09 16:59:00,DOC_103,Doctor,Neurology,PAT_1013,Neurology,VIEW_LABS,1,1,5,0,0,0,Normal,16,0,0,1,3,16.8,Low,Normal clinical access pattern
+LOG_11089,2026-11-16 08:40:00,DOC_101,Doctor,Cardiology,PAT_1108,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,8,0,0,1,4,23.2,Low,Normal clinical access pattern
+LOG_11094,2026-11-05 17:40:00,DOC_102,Doctor,Oncology,PAT_1191,Oncology,VIEW_LABS,1,1,4,0,0,0,Normal,17,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_11095,2026-11-10 12:31:00,REC_301,Receptionist,General,PAT_1134,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,12,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_11101,2026-11-09 13:04:00,NUR_202,Nurse,Oncology,PAT_1100,Oncology,VIEW_EHR,1,1,10,0,1,1,Off_Hour_Access,13,0,0,2,2,24.3,Low,Access outside assigned shift hours
+LOG_11106,2026-11-19 09:09:00,ADM_401,Admin,Administration,PAT_1019,General,VIEW_EHR,1,0,5,0,0,0,Normal,9,0,0,4,2,63.8,Medium,User not part of patient's assigned care team
+LOG_11107,2026-11-09 16:39:00,DOC_101,Doctor,Cardiology,PAT_1001,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,16,0,0,1,4,23.2,Low,Normal clinical access pattern
+LOG_11110,2026-11-14 16:49:00,REC_301,Receptionist,General,PAT_1069,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,16,1,0,3,1,54.3,Medium,Normal clinical access pattern
+LOG_11111,2026-11-23 21:31:00,NUR_202,Nurse,Oncology,PAT_1046,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,21,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11117,2026-11-01 05:25:00,NUR_202,Nurse,Oncology,PAT_1093,Oncology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,5,1,0,2,4,64.5,Medium,Normal clinical access pattern
+LOG_11118,2026-11-24 13:20:00,ADM_401,Admin,Administration,PAT_1112,Cardiology,VIEW_EHR,1,0,1,0,0,0,Normal,13,0,0,4,2,85.6,High,User not part of patient's assigned care team
+LOG_11123,2026-11-26 17:37:00,NUR_201,Nurse,Cardiology,PAT_1074,Cardiology,VIEW_LABS,1,1,2,0,0,0,Normal,17,0,0,2,3,0.0,Low,Normal clinical access pattern
+LOG_11126,2026-11-21 11:02:00,DOC_102,Doctor,Oncology,PAT_1165,Oncology,VIEW_EHR,1,1,6,0,0,0,Normal,11,1,0,1,2,57.0,Medium,Normal clinical access pattern
+LOG_11127,2026-11-04 09:30:00,REC_301,Receptionist,General,PAT_1144,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,9,0,0,3,1,31.9,Low,Normal clinical access pattern
+LOG_11129,2026-11-14 14:54:00,DOC_103,Doctor,Neurology,PAT_1111,Neurology,VIEW_EHR,1,1,1,0,0,0,Normal,14,1,0,1,2,64.4,Medium,Normal clinical access pattern
+LOG_11130,2026-11-26 16:13:00,NUR_201,Nurse,Cardiology,PAT_1038,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,16,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11131,2026-11-01 16:29:00,REC_301,Receptionist,General,PAT_1137,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,16,1,0,3,1,56.3,Medium,Normal clinical access pattern
+LOG_11132,2026-11-07 15:24:00,NUR_203,Nurse,Orthopedics,PAT_1115,Cardiology,VIEW_EHR,1,0,8,0,0,1,Cross_Department_Snooping,15,1,1,2,2,84.8,High,Cross-department access (Orthopedics -> Cardiology)
+LOG_11133,2026-11-24 10:16:00,DOC_103,Doctor,Neurology,PAT_1192,Neurology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,10,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_11135,2026-11-04 09:50:00,REC_301,Receptionist,General,PAT_1047,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,9,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_11136,2026-11-23 10:20:00,DOC_102,Doctor,Oncology,PAT_1131,Oncology,VIEW_LABS,1,1,6,0,0,0,Normal,10,0,0,1,3,37.0,Low,Normal clinical access pattern
+LOG_11137,2026-11-01 15:47:00,NUR_203,Nurse,Orthopedics,PAT_1020,Orthopedics,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,15,1,0,2,4,58.4,Medium,Normal clinical access pattern
+LOG_11141,2026-11-13 16:21:00,DOC_103,Doctor,Neurology,PAT_1192,Neurology,VIEW_LABS,1,1,2,0,0,0,Normal,16,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_11144,2026-11-09 14:28:00,NUR_203,Nurse,Orthopedics,PAT_1058,General,VIEW_EHR,1,0,15,0,0,1,Cross_Department_Snooping,14,0,1,2,2,57.7,Medium,High access volume (15 records in 1 hr); Cross-department access (Orthopedics -> General)
+LOG_11145,2026-11-16 18:38:00,DOC_102,Doctor,Oncology,PAT_1066,Oncology,VIEW_EHR,1,1,5,0,0,0,Normal,18,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_11155,2026-11-22 08:15:00,DOC_103,Doctor,Neurology,PAT_1149,Neurology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,8,1,0,1,4,67.0,Medium,Normal clinical access pattern
+LOG_11156,2026-11-01 12:11:00,REC_301,Receptionist,General,PAT_1158,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,12,1,0,3,1,56.3,Medium,Normal clinical access pattern
+LOG_11161,2026-11-22 04:07:00,NUR_202,Nurse,Oncology,PAT_1185,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,4,1,0,2,2,50.6,Medium,Normal clinical access pattern
+LOG_11162,2026-11-08 11:01:00,ADM_401,Admin,Administration,PAT_1128,General,VIEW_EHR,1,0,6,0,0,0,Normal,11,1,0,4,2,96.1,High,User not part of patient's assigned care team
+LOG_11168,2026-11-26 13:20:00,NUR_202,Nurse,Oncology,PAT_1074,Cardiology,VIEW_EHR,1,0,10,0,1,1,Off_Hour_Access,13,0,1,2,2,57.7,Medium,Cross-department access (Oncology -> Cardiology); Access outside assigned shift hours
+LOG_11169,2026-11-16 08:08:00,REC_301,Receptionist,General,PAT_1048,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,8,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_11174,2026-11-05 15:10:00,DOC_103,Doctor,Neurology,PAT_1166,Neurology,VIEW_EHR,1,1,5,0,0,0,Normal,15,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_11175,2026-11-26 16:57:00,NUR_202,Nurse,Oncology,PAT_1134,General,VIEW_EHR,1,0,11,0,0,1,Cross_Department_Snooping,16,0,1,2,2,57.7,Medium,Cross-department access (Oncology -> General)
+LOG_11178,2026-11-17 07:07:00,NUR_201,Nurse,Cardiology,PAT_1143,Cardiology,VIEW_LABS,1,1,5,0,0,0,Normal,7,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_11179,2026-11-23 14:33:00,DOC_102,Doctor,Oncology,PAT_1119,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,14,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_11181,2026-11-02 10:20:00,ADM_401,Admin,Administration,PAT_1006,Cardiology,VIEW_LABS,1,0,3,0,0,0,Normal,10,0,0,4,3,64.5,Medium,User not part of patient's assigned care team
+LOG_11183,2026-11-05 00:42:00,NUR_202,Nurse,Oncology,PAT_1181,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,0,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_11185,2026-11-21 11:29:00,DOC_101,Doctor,Cardiology,PAT_1146,Oncology,VIEW_EHR,1,0,13,0,0,1,Cross_Department_Snooping,11,1,1,1,2,86.5,High,Cross-department access (Cardiology -> Oncology)
+LOG_11186,2026-11-01 02:09:00,NUR_202,Nurse,Oncology,PAT_1146,Oncology,VIEW_LABS,1,1,6,0,0,0,Normal,2,1,0,2,3,56.4,Medium,Normal clinical access pattern
+LOG_11188,2026-11-08 11:22:00,DOC_101,Doctor,Cardiology,PAT_1163,Orthopedics,VIEW_EHR,1,0,20,0,0,1,Cross_Department_Snooping,11,1,1,1,2,86.5,High,High access volume (20 records in 1 hr); Cross-department access (Cardiology -> Orthopedics)
+LOG_11190,2026-11-14 09:10:00,DOC_102,Doctor,Oncology,PAT_1041,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,9,1,0,1,4,50.4,Medium,Normal clinical access pattern
+LOG_11191,2026-11-20 13:37:00,ADM_401,Admin,Administration,PAT_1041,Oncology,VIEW_EHR,1,0,5,0,0,0,Normal,13,0,0,4,2,63.8,Medium,User not part of patient's assigned care team
+LOG_11192,2026-11-24 11:22:00,DOC_102,Doctor,Oncology,PAT_1046,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,11,0,0,1,4,23.2,Low,Normal clinical access pattern
+LOG_11193,2026-11-22 12:39:00,REC_301,Receptionist,General,PAT_1048,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,12,1,0,3,1,61.7,Medium,Normal clinical access pattern
+LOG_11197,2026-11-03 09:03:00,NUR_203,Nurse,Orthopedics,PAT_1010,Orthopedics,VIEW_EHR,1,1,3,0,0,0,Normal,9,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_11198,2026-11-20 14:44:00,ADM_401,Admin,Administration,PAT_1078,Cardiology,VIEW_LABS,1,0,6,0,0,0,Normal,14,0,0,4,3,74.2,High,User not part of patient's assigned care team
+LOG_11202,2026-11-17 11:06:00,DOC_103,Doctor,Neurology,PAT_1138,Neurology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,11,0,0,1,4,29.7,Low,Normal clinical access pattern
+LOG_11203,2026-11-26 17:17:00,ADM_401,Admin,Administration,PAT_1095,Cardiology,VIEW_EHR,1,0,6,0,0,0,Normal,17,0,0,4,2,74.3,High,User not part of patient's assigned care team
+LOG_11207,2026-11-04 02:15:00,NUR_202,Nurse,Oncology,PAT_1081,Oncology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,2,0,0,2,4,43.4,Medium,Normal clinical access pattern
+LOG_11209,2026-11-17 12:38:00,DOC_103,Doctor,Neurology,PAT_1190,Oncology,VIEW_EHR,1,0,32,0,0,1,Bulk_Snooping,12,0,1,1,2,70.0,High,High access volume (32 records in 1 hr); Cross-department access (Neurology -> Oncology)
+LOG_11214,2026-11-01 14:52:00,ADM_401,Admin,Administration,PAT_1003,Oncology,VIEW_EHR,1,0,4,0,0,0,Normal,14,1,0,4,2,86.7,High,User not part of patient's assigned care team
+LOG_11217,2026-11-22 15:27:00,DOC_102,Doctor,Oncology,PAT_1046,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,15,1,0,1,4,55.7,Medium,Normal clinical access pattern
+LOG_11221,2026-11-20 13:20:00,NUR_203,Nurse,Orthopedics,PAT_1120,Orthopedics,VIEW_EHR,1,1,6,0,0,0,Normal,13,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_11226,2026-11-22 12:01:00,NUR_201,Nurse,Cardiology,PAT_1053,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,12,1,0,2,2,35.3,Low,Normal clinical access pattern
+LOG_11230,2026-11-20 14:31:00,ADM_401,Admin,Administration,PAT_1013,Neurology,VIEW_EHR,1,0,12,1,0,1,Cross_Department_Snooping,14,0,0,4,2,74.3,High,User not part of patient's assigned care team
+LOG_11232,2026-11-19 08:56:00,REC_301,Receptionist,General,PAT_1194,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,8,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_11238,2026-11-09 12:40:00,DOC_101,Doctor,Cardiology,PAT_1039,Cardiology,VIEW_LABS,1,1,4,0,0,0,Normal,12,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_11242,2026-11-16 12:12:00,DOC_103,Doctor,Neurology,PAT_1127,Neurology,VIEW_EHR,1,1,4,0,0,0,Normal,12,0,0,1,2,22.2,Low,Normal clinical access pattern
+LOG_11245,2026-11-06 15:27:00,NUR_203,Nurse,Orthopedics,PAT_1057,Orthopedics,VIEW_EHR,1,1,4,0,0,0,Normal,15,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_11246,2026-11-13 15:08:00,DOC_102,Doctor,Oncology,PAT_1077,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,15,0,0,1,2,35.3,Low,Normal clinical access pattern
+LOG_11249,2026-11-25 10:39:00,NUR_201,Nurse,Cardiology,PAT_1125,Cardiology,VIEW_EHR,1,1,1,0,0,0,Normal,10,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_11250,2026-11-24 09:24:00,REC_301,Receptionist,General,PAT_1134,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,9,0,0,3,1,39.0,Low,Normal clinical access pattern
+LOG_11252,2026-11-26 11:33:00,REC_301,Receptionist,General,PAT_1194,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,11,0,0,3,1,37.4,Low,Normal clinical access pattern
+LOG_11253,2026-11-15 14:51:00,ADM_401,Admin,Administration,PAT_1047,General,UPDATE_PRESCRIPTION,1,0,5,0,0,0,Normal,14,1,0,4,4,94.0,High,User not part of patient's assigned care team
+LOG_11258,2026-11-07 13:09:00,DOC_101,Doctor,Cardiology,PAT_1064,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,13,1,0,1,3,54.5,Medium,Normal clinical access pattern
+LOG_11259,2026-11-03 13:16:00,DOC_101,Doctor,Cardiology,PAT_1136,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,13,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_11262,2026-11-25 14:05:00,DOC_103,Doctor,Neurology,PAT_1076,Neurology,VIEW_EHR,1,1,2,0,0,0,Normal,14,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_11264,2026-11-15 08:04:00,NUR_203,Nurse,Orthopedics,PAT_1035,Orthopedics,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,8,1,0,2,4,64.5,Medium,Normal clinical access pattern
+LOG_11266,2026-11-07 10:21:00,NUR_201,Nurse,Cardiology,PAT_1169,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,10,1,0,2,2,43.2,Medium,Normal clinical access pattern
+LOG_11270,2026-11-10 15:23:00,NUR_203,Nurse,Orthopedics,PAT_1079,Orthopedics,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,15,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_11271,2026-11-26 23:27:00,NUR_202,Nurse,Oncology,PAT_1165,Oncology,VIEW_LABS,1,1,5,0,0,0,Normal,23,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_11273,2026-11-12 16:54:00,DOC_103,Doctor,Neurology,PAT_1151,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,16,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_11275,2026-11-26 20:23:00,NUR_202,Nurse,Oncology,PAT_1155,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,20,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_11276,2026-11-19 13:03:00,DOC_103,Doctor,Neurology,PAT_1068,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,13,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_11277,2026-11-16 18:34:00,DOC_102,Doctor,Oncology,PAT_1100,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,18,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_11279,2026-11-15 12:03:00,DOC_101,Doctor,Cardiology,PAT_1014,Oncology,VIEW_EHR,1,0,12,0,0,1,Cross_Department_Snooping,12,1,1,1,2,86.5,High,Cross-department access (Cardiology -> Oncology)
+LOG_11282,2026-11-09 09:01:00,DOC_101,Doctor,Cardiology,PAT_1053,Cardiology,VIEW_LABS,1,1,2,0,0,0,Normal,9,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_11286,2026-11-04 14:32:00,ADM_401,Admin,Administration,PAT_1178,Orthopedics,VIEW_LABS,1,0,5,0,0,0,Normal,14,0,0,4,3,60.0,Medium,User not part of patient's assigned care team
+LOG_11290,2026-11-11 17:53:00,DOC_102,Doctor,Oncology,PAT_1020,Orthopedics,VIEW_RESTRICTED_DIAGNOSIS,0,0,11,5,0,1,Restricted_Probing,17,0,1,1,5,67.9,Medium,Cross-department access (Oncology -> Orthopedics); Repeated restricted access failures (5 attempts)
+LOG_11291,2026-11-17 14:17:00,REC_301,Receptionist,General,PAT_1158,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,14,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_11294,2026-11-26 14:07:00,REC_301,Receptionist,General,PAT_1117,Orthopedics,VIEW_EHR,1,0,47,1,0,1,Bulk_Snooping,14,0,1,3,2,67.7,Medium,High access volume (47 records in 1 hr); Cross-department access (General -> Orthopedics)
+LOG_11297,2026-11-11 08:20:00,NUR_201,Nurse,Cardiology,PAT_1112,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,8,0,0,2,4,22.2,Low,Normal clinical access pattern
+LOG_11298,2026-11-15 13:55:00,NUR_201,Nurse,Cardiology,PAT_1099,General,VIEW_EHR,1,0,20,1,0,1,Cross_Department_Snooping,13,1,1,2,2,84.8,High,High access volume (20 records in 1 hr); Cross-department access (Cardiology -> General)
+LOG_11305,2026-11-04 14:09:00,DOC_102,Doctor,Oncology,PAT_1118,Orthopedics,VIEW_EHR,1,0,32,0,0,1,Bulk_Snooping,14,0,1,1,2,70.0,High,High access volume (32 records in 1 hr); Cross-department access (Oncology -> Orthopedics)
+LOG_11308,2026-11-01 10:47:00,NUR_201,Nurse,Cardiology,PAT_1132,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,10,1,0,2,2,32.5,Low,Normal clinical access pattern
+LOG_11311,2026-11-19 10:06:00,REC_301,Receptionist,General,PAT_1085,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,10,0,0,3,1,37.4,Low,Normal clinical access pattern
+LOG_11312,2026-11-02 13:48:00,NUR_201,Nurse,Cardiology,PAT_1064,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,13,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_11314,2026-11-11 17:30:00,NUR_201,Nurse,Cardiology,PAT_1102,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,17,0,0,2,4,43.4,Medium,Normal clinical access pattern
+LOG_11319,2026-11-24 16:40:00,NUR_203,Nurse,Orthopedics,PAT_1123,Orthopedics,VIEW_EHR,1,1,2,0,0,0,Normal,16,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11322,2026-11-20 15:20:00,DOC_101,Doctor,Cardiology,PAT_1121,Orthopedics,VIEW_EHR,1,0,58,1,0,1,Bulk_Snooping,15,0,1,1,2,70.0,High,High access volume (58 records in 1 hr); Cross-department access (Cardiology -> Orthopedics)
+LOG_11323,2026-11-14 10:21:00,DOC_102,Doctor,Oncology,PAT_1175,Oncology,VIEW_LABS,1,1,1,0,0,0,Normal,10,1,0,1,3,54.5,Medium,Normal clinical access pattern
+LOG_11324,2026-11-17 12:23:00,DOC_101,Doctor,Cardiology,PAT_1038,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,12,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_11328,2026-11-20 09:15:00,DOC_102,Doctor,Oncology,PAT_1181,Oncology,VIEW_LABS,1,1,3,0,0,0,Normal,9,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_11332,2026-11-05 16:12:00,DOC_102,Doctor,Oncology,PAT_1109,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,16,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_11336,2026-11-19 16:02:00,DOC_101,Doctor,Cardiology,PAT_1108,Cardiology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,16,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_11341,2026-11-11 03:15:00,NUR_202,Nurse,Oncology,PAT_1066,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,3,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11342,2026-11-20 15:39:00,DOC_103,Doctor,Neurology,PAT_1124,Neurology,VIEW_EHR,1,1,4,0,0,0,Normal,15,0,0,1,2,22.2,Low,Normal clinical access pattern
+LOG_11344,2026-11-23 08:00:00,NUR_201,Nurse,Cardiology,PAT_1173,Cardiology,VIEW_EHR,1,1,6,0,0,0,Normal,8,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_11347,2026-11-24 09:58:00,NUR_201,Nurse,Cardiology,PAT_1176,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,9,0,0,2,4,22.2,Low,Normal clinical access pattern
+LOG_11348,2026-11-05 13:46:00,DOC_102,Doctor,Oncology,PAT_1139,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,13,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_11353,2026-11-19 14:55:00,ADM_401,Admin,Administration,PAT_1175,Oncology,VIEW_LABS,1,0,3,0,0,0,Normal,14,0,0,4,3,64.5,Medium,User not part of patient's assigned care team
+LOG_11356,2026-11-21 10:34:00,DOC_102,Doctor,Oncology,PAT_1190,Oncology,VIEW_EHR,1,1,6,0,0,0,Normal,10,1,0,1,2,57.0,Medium,Normal clinical access pattern
+LOG_11363,2026-11-09 11:30:00,DOC_103,Doctor,Neurology,PAT_1020,Orthopedics,VIEW_EHR,1,0,25,1,0,1,Bulk_Snooping,11,0,1,1,2,70.0,High,High access volume (25 records in 1 hr); Cross-department access (Neurology -> Orthopedics)
+LOG_11366,2026-11-09 14:28:00,DOC_102,Doctor,Oncology,PAT_1157,Oncology,VIEW_EHR,1,1,45,0,0,1,Bulk_Snooping,14,0,0,1,2,49.4,Medium,High access volume (45 records in 1 hr)
+LOG_11368,2026-11-02 12:14:00,REC_301,Receptionist,General,PAT_1077,Oncology,VIEW_EHR,1,0,9,0,0,1,Cross_Department_Snooping,12,0,1,3,2,67.7,Medium,Cross-department access (General -> Oncology)
+LOG_11370,2026-11-07 16:05:00,NUR_203,Nurse,Orthopedics,PAT_1167,Orthopedics,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,16,1,0,2,4,49.2,Medium,Normal clinical access pattern
+LOG_11373,2026-11-06 11:21:00,NUR_203,Nurse,Orthopedics,PAT_1055,Orthopedics,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,11,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_11375,2026-11-14 13:50:00,REC_301,Receptionist,General,PAT_1099,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,13,1,0,3,1,58.0,Medium,Normal clinical access pattern
+LOG_11378,2026-11-04 02:26:00,ADM_401,Admin,Administration,PAT_1090,Oncology,VIEW_EHR,1,0,12,0,1,1,Off_Hour_Access,2,0,0,4,2,74.3,High,Access outside assigned shift hours
+LOG_11379,2026-11-05 12:13:00,ADM_401,Admin,Administration,PAT_1075,Neurology,VIEW_LABS,1,0,2,0,0,0,Normal,12,0,0,4,3,61.0,Medium,User not part of patient's assigned care team
+LOG_11381,2026-11-25 18:51:00,NUR_201,Nurse,Cardiology,PAT_1078,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,18,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11383,2026-11-16 11:12:00,DOC_102,Doctor,Oncology,PAT_1172,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,11,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_11387,2026-11-11 10:15:00,DOC_102,Doctor,Oncology,PAT_1050,Oncology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,10,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_11388,2026-11-21 13:51:00,NUR_202,Nurse,Oncology,PAT_1080,General,VIEW_EHR,1,0,5,0,1,1,Off_Hour_Access,13,1,1,2,2,75.3,High,Cross-department access (Oncology -> General); Access outside assigned shift hours
+LOG_11390,2026-11-07 13:00:00,DOC_101,Doctor,Cardiology,PAT_1156,Cardiology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,13,1,0,1,4,57.4,Medium,Normal clinical access pattern
+LOG_11391,2026-11-13 14:09:00,REC_301,Receptionist,General,PAT_1034,Oncology,VIEW_EHR,1,0,14,1,0,1,Cross_Department_Snooping,14,0,1,3,2,67.7,Medium,Cross-department access (General -> Oncology)
+LOG_11392,2026-11-11 03:17:00,NUR_202,Nurse,Oncology,PAT_1133,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,3,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_11395,2026-11-10 10:42:00,ADM_401,Admin,Administration,PAT_1078,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,11,6,0,1,Restricted_Probing,10,0,0,4,5,83.6,High,Repeated restricted access failures (6 attempts)
+LOG_11396,2026-11-14 10:04:00,ADM_401,Admin,Administration,PAT_1154,Cardiology,UPDATE_PRESCRIPTION,1,0,2,0,0,0,Normal,10,1,0,4,4,90.3,High,User not part of patient's assigned care team
+LOG_11400,2026-11-20 08:29:00,NUR_201,Nurse,Cardiology,PAT_1143,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,8,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_11402,2026-11-25 12:39:00,NUR_203,Nurse,Orthopedics,PAT_1121,Orthopedics,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,12,0,0,2,4,22.7,Low,Normal clinical access pattern
+LOG_11403,2026-11-26 11:48:00,DOC_103,Doctor,Neurology,PAT_1107,Neurology,VIEW_EHR,1,1,5,0,0,0,Normal,11,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_11408,2026-11-04 15:47:00,DOC_101,Doctor,Cardiology,PAT_1062,Neurology,VIEW_EHR,1,0,19,1,0,1,Cross_Department_Snooping,15,0,1,1,2,70.0,High,High access volume (19 records in 1 hr); Cross-department access (Cardiology -> Neurology)
+LOG_11412,2026-11-15 15:59:00,NUR_201,Nurse,Cardiology,PAT_1148,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,15,1,0,2,3,47.9,Medium,Normal clinical access pattern
+LOG_11414,2026-11-17 16:06:00,DOC_103,Doctor,Neurology,PAT_1127,Neurology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,16,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_11416,2026-11-08 10:36:00,ADM_401,Admin,Administration,PAT_1121,Orthopedics,VIEW_EHR,1,0,27,0,0,1,Bulk_Snooping,10,1,0,4,2,96.1,High,High access volume (27 records in 1 hr)
+LOG_11417,2026-11-25 15:44:00,ADM_401,Admin,Administration,PAT_1071,Oncology,VIEW_LABS,1,0,3,0,0,0,Normal,15,0,0,4,3,64.5,Medium,User not part of patient's assigned care team
+LOG_11420,2026-11-09 19:40:00,NUR_202,Nurse,Oncology,PAT_1179,Oncology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,19,0,0,2,4,22.2,Low,Normal clinical access pattern
+LOG_11427,2026-11-10 10:21:00,REC_301,Receptionist,General,PAT_1037,Neurology,VIEW_EHR,1,0,45,1,0,1,Bulk_Snooping,10,0,1,3,2,67.7,Medium,High access volume (45 records in 1 hr); Cross-department access (General -> Neurology)
+LOG_11430,2026-11-01 12:32:00,DOC_102,Doctor,Oncology,PAT_1051,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,12,1,0,1,4,55.7,Medium,Normal clinical access pattern
+LOG_11433,2026-11-01 08:42:00,DOC_103,Doctor,Neurology,PAT_1015,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,8,1,0,1,3,29.8,Low,Normal clinical access pattern
+LOG_11434,2026-11-07 12:41:00,NUR_201,Nurse,Cardiology,PAT_1074,Cardiology,VIEW_EHR,1,1,4,0,0,0,Normal,12,1,0,2,2,37.8,Low,Normal clinical access pattern
+LOG_11436,2026-11-12 21:47:00,NUR_202,Nurse,Oncology,PAT_1054,Oncology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,21,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_11439,2026-11-12 10:25:00,DOC_102,Doctor,Oncology,PAT_1133,Oncology,VIEW_LABS,1,1,2,0,0,0,Normal,10,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_11442,2026-11-16 12:01:00,REC_301,Receptionist,General,PAT_1101,Orthopedics,VIEW_EHR,1,0,8,0,0,1,Cross_Department_Snooping,12,0,1,3,2,67.7,Medium,Cross-department access (General -> Orthopedics)
+LOG_11446,2026-11-09 09:46:00,ADM_401,Admin,Administration,PAT_1119,Oncology,UPDATE_PRESCRIPTION,1,0,6,0,0,0,Normal,9,0,0,4,4,83.6,High,User not part of patient's assigned care team
+LOG_11447,2026-11-20 13:54:00,NUR_202,Nurse,Oncology,PAT_1175,Oncology,VIEW_EHR,1,1,12,0,1,1,Off_Hour_Access,13,0,0,2,2,24.3,Low,Access outside assigned shift hours
+LOG_11450,2026-11-17 16:55:00,DOC_101,Doctor,Cardiology,PAT_1132,Cardiology,VIEW_EHR,1,1,34,0,0,1,Bulk_Snooping,16,0,0,1,2,49.4,Medium,High access volume (34 records in 1 hr)
+LOG_11453,2026-11-15 10:55:00,DOC_101,Doctor,Cardiology,PAT_1136,Cardiology,VIEW_LABS,1,1,4,0,0,0,Normal,10,1,0,1,3,29.6,Low,Normal clinical access pattern
+LOG_11455,2026-11-25 16:55:00,NUR_202,Nurse,Oncology,PAT_1131,Oncology,VIEW_RESTRICTED_DIAGNOSIS,0,1,5,5,0,1,Restricted_Probing,16,0,0,2,5,22.2,Low,Repeated restricted access failures (5 attempts)
+LOG_11464,2026-11-15 19:50:00,NUR_202,Nurse,Oncology,PAT_1170,Oncology,VIEW_LABS,1,1,5,0,0,0,Normal,19,1,0,2,3,48.7,Medium,Normal clinical access pattern
+LOG_11470,2026-11-01 14:55:00,NUR_202,Nurse,Oncology,PAT_1020,Orthopedics,VIEW_RESTRICTED_DIAGNOSIS,0,0,12,10,0,1,Restricted_Probing,14,1,1,2,5,88.7,High,Cross-department access (Oncology -> Orthopedics); Repeated restricted access failures (10 attempts)
+LOG_11471,2026-11-03 13:25:00,DOC_102,Doctor,Oncology,PAT_1051,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,13,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_11474,2026-11-07 12:30:00,DOC_103,Doctor,Neurology,PAT_1017,Neurology,VIEW_LABS,1,1,1,0,0,0,Normal,12,1,0,1,3,54.5,Medium,Normal clinical access pattern
+LOG_11476,2026-11-17 14:14:00,DOC_101,Doctor,Cardiology,PAT_1196,Cardiology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,14,0,0,1,4,13.5,Low,Normal clinical access pattern
+LOG_11481,2026-11-20 16:19:00,DOC_103,Doctor,Neurology,PAT_1142,Neurology,VIEW_LABS,1,1,5,0,0,0,Normal,16,0,0,1,3,16.8,Low,Normal clinical access pattern
+LOG_11482,2026-11-03 13:38:00,DOC_101,Doctor,Cardiology,PAT_1004,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,5,6,0,1,Restricted_Probing,13,0,1,1,5,53.7,Medium,Cross-department access (Cardiology -> General); Repeated restricted access failures (6 attempts)
+LOG_11491,2026-11-21 12:35:00,DOC_101,Doctor,Cardiology,PAT_1164,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,12,1,0,1,3,54.5,Medium,Normal clinical access pattern
+LOG_11494,2026-11-14 13:50:00,DOC_102,Doctor,Oncology,PAT_1077,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,13,1,0,1,4,57.6,Medium,Normal clinical access pattern
+LOG_11497,2026-11-12 15:45:00,REC_301,Receptionist,General,PAT_1016,Orthopedics,VIEW_RESTRICTED_DIAGNOSIS,0,0,12,5,0,1,Restricted_Probing,15,0,1,3,5,74.5,High,Cross-department access (General -> Orthopedics); Repeated restricted access failures (5 attempts)
+LOG_11500,2026-11-13 17:56:00,NUR_201,Nurse,Cardiology,PAT_1187,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,17,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_11503,2026-11-15 14:59:00,NUR_202,Nurse,Oncology,PAT_1159,Neurology,VIEW_EHR,1,0,16,1,0,1,Cross_Department_Snooping,14,1,1,2,2,84.8,High,High access volume (16 records in 1 hr); Cross-department access (Oncology -> Neurology)
+LOG_11510,2026-11-05 17:26:00,DOC_101,Doctor,Cardiology,PAT_1039,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,17,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_11514,2026-11-16 17:27:00,NUR_203,Nurse,Orthopedics,PAT_1117,Orthopedics,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,17,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_11516,2026-11-15 16:25:00,NUR_203,Nurse,Orthopedics,PAT_1167,Orthopedics,VIEW_LABS,1,1,1,0,0,0,Normal,16,1,0,2,3,47.9,Medium,Normal clinical access pattern
+LOG_11518,2026-11-21 15:25:00,DOC_102,Doctor,Oncology,PAT_1034,Oncology,VIEW_LABS,1,1,5,0,0,0,Normal,15,1,0,1,3,44.9,Medium,Normal clinical access pattern
+LOG_11519,2026-11-06 13:38:00,DOC_103,Doctor,Neurology,PAT_1062,Neurology,VIEW_LABS,1,1,1,0,0,0,Normal,13,0,0,1,3,20.7,Low,Normal clinical access pattern
+LOG_11529,2026-11-24 22:37:00,NUR_202,Nurse,Oncology,PAT_1003,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,22,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_11535,2026-11-15 09:33:00,DOC_101,Doctor,Cardiology,PAT_1059,Cardiology,VIEW_LABS,1,1,2,0,0,0,Normal,9,1,0,1,3,39.4,Low,Normal clinical access pattern
+LOG_11536,2026-11-26 10:04:00,NUR_202,Nurse,Oncology,PAT_1012,Oncology,VIEW_EHR,1,1,28,1,0,1,Bulk_Snooping,10,0,0,2,2,24.3,Low,High access volume (28 records in 1 hr)
+LOG_11538,2026-11-14 13:39:00,ADM_401,Admin,Administration,PAT_1043,Neurology,VIEW_EHR,1,0,6,0,0,0,Normal,13,1,0,4,2,96.1,High,User not part of patient's assigned care team
+LOG_11541,2026-11-25 13:32:00,DOC_102,Doctor,Oncology,PAT_1016,Orthopedics,VIEW_RESTRICTED_DIAGNOSIS,0,0,7,8,0,1,Restricted_Probing,13,0,1,1,5,67.9,Medium,Cross-department access (Oncology -> Orthopedics); Repeated restricted access failures (8 attempts)
+LOG_11545,2026-11-11 09:56:00,REC_301,Receptionist,General,PAT_1061,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,9,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_11546,2026-11-17 13:41:00,DOC_101,Doctor,Cardiology,PAT_1156,Cardiology,VIEW_LABS,1,1,3,0,0,0,Normal,13,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_11547,2026-11-13 12:28:00,NUR_203,Nurse,Orthopedics,PAT_1057,Orthopedics,VIEW_EHR,1,1,5,0,0,0,Normal,12,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11549,2026-11-02 10:45:00,REC_301,Receptionist,General,PAT_1135,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,10,0,0,3,1,37.4,Low,Normal clinical access pattern
+LOG_11551,2026-11-15 11:13:00,NUR_201,Nurse,Cardiology,PAT_1106,Cardiology,VIEW_LABS,1,1,3,0,0,0,Normal,11,1,0,2,3,40.2,Medium,Normal clinical access pattern
+LOG_11555,2026-11-03 11:42:00,DOC_101,Doctor,Cardiology,PAT_1176,Cardiology,VIEW_LABS,1,1,2,0,0,0,Normal,11,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_11557,2026-11-24 14:48:00,NUR_201,Nurse,Cardiology,PAT_1115,Cardiology,VIEW_LABS,1,1,3,0,0,0,Normal,14,0,0,2,3,6.9,Low,Normal clinical access pattern
+LOG_11558,2026-11-19 15:07:00,NUR_202,Nurse,Oncology,PAT_1124,Neurology,VIEW_EHR,1,0,46,0,0,1,Bulk_Snooping,15,0,1,2,2,57.7,Medium,High access volume (46 records in 1 hr); Cross-department access (Oncology -> Neurology)
+LOG_11559,2026-11-15 12:48:00,DOC_103,Doctor,Neurology,PAT_1160,Neurology,VIEW_EHR,1,1,6,0,0,0,Normal,12,1,0,1,2,57.0,Medium,Normal clinical access pattern
+LOG_11560,2026-11-21 09:53:00,DOC_103,Doctor,Neurology,PAT_1142,Neurology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,9,1,0,1,4,57.4,Medium,Normal clinical access pattern
+LOG_11561,2026-11-18 12:13:00,DOC_103,Doctor,Neurology,PAT_1171,Neurology,VIEW_EHR,1,1,5,0,0,0,Normal,12,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_11563,2026-11-26 09:24:00,REC_301,Receptionist,General,PAT_1164,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,5,8,0,1,Restricted_Probing,9,0,1,3,5,63.1,Medium,Cross-department access (General -> Cardiology); Repeated restricted access failures (8 attempts)
+LOG_11564,2026-11-20 10:24:00,REC_301,Receptionist,General,PAT_1137,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,10,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_11565,2026-11-06 13:50:00,NUR_203,Nurse,Orthopedics,PAT_1063,Orthopedics,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,13,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_11566,2026-11-09 13:55:00,DOC_101,Doctor,Cardiology,PAT_1157,Oncology,VIEW_EHR,1,0,56,0,0,1,Bulk_Snooping,13,0,1,1,2,70.0,High,High access volume (56 records in 1 hr); Cross-department access (Cardiology -> Oncology)
+LOG_11567,2026-11-22 15:32:00,DOC_102,Doctor,Oncology,PAT_1190,Oncology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,15,1,0,1,4,67.0,Medium,Normal clinical access pattern
+LOG_11570,2026-11-06 02:20:00,ADM_401,Admin,Administration,PAT_1073,General,VIEW_EHR,1,0,5,0,1,1,Off_Hour_Access,2,0,0,4,2,63.8,Medium,Access outside assigned shift hours
+LOG_11573,2026-11-20 17:24:00,DOC_102,Doctor,Oncology,PAT_1185,Oncology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,17,0,0,1,4,29.7,Low,Normal clinical access pattern
+LOG_11578,2026-11-22 13:25:00,NUR_202,Nurse,Oncology,PAT_1090,Oncology,VIEW_EHR,1,1,10,0,1,1,Off_Hour_Access,13,1,0,2,2,56.1,Medium,Access outside assigned shift hours
+LOG_11579,2026-11-03 17:58:00,NUR_203,Nurse,Orthopedics,PAT_1093,Oncology,VIEW_RESTRICTED_DIAGNOSIS,0,0,12,4,0,1,Restricted_Probing,17,0,1,2,5,63.5,Medium,Cross-department access (Orthopedics -> Oncology); Repeated restricted access failures (4 attempts)
+LOG_11581,2026-11-16 09:02:00,NUR_203,Nurse,Orthopedics,PAT_1078,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,6,6,0,1,Restricted_Probing,9,0,1,2,5,63.5,Medium,Cross-department access (Orthopedics -> Cardiology); Repeated restricted access failures (6 attempts)
+LOG_11582,2026-11-04 17:24:00,DOC_101,Doctor,Cardiology,PAT_1038,Cardiology,VIEW_EHR,1,1,1,0,0,0,Normal,17,0,0,1,2,35.3,Low,Normal clinical access pattern
+LOG_11586,2026-11-25 09:36:00,REC_301,Receptionist,General,PAT_1135,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,9,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_11590,2026-11-08 13:02:00,DOC_102,Doctor,Oncology,PAT_1174,Cardiology,VIEW_EHR,1,0,13,1,0,1,Cross_Department_Snooping,13,1,1,1,2,86.5,High,Cross-department access (Oncology -> Cardiology)
+LOG_11591,2026-11-04 09:13:00,ADM_401,Admin,Administration,PAT_1052,Cardiology,VIEW_EHR,1,0,6,0,0,0,Normal,9,0,0,4,2,74.3,High,User not part of patient's assigned care team
+LOG_11594,2026-11-05 17:27:00,NUR_203,Nurse,Orthopedics,PAT_1045,Orthopedics,VIEW_EHR,1,1,5,0,0,0,Normal,17,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11595,2026-11-20 10:58:00,DOC_101,Doctor,Cardiology,PAT_1032,Cardiology,VIEW_LABS,1,1,6,0,0,0,Normal,10,0,0,1,3,37.0,Low,Normal clinical access pattern
+LOG_11596,2026-11-26 12:06:00,DOC_103,Doctor,Neurology,PAT_1183,Neurology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,12,0,0,1,4,40.1,Medium,Normal clinical access pattern
+LOG_11599,2026-11-10 12:47:00,DOC_102,Doctor,Oncology,PAT_1189,Orthopedics,VIEW_EHR,1,0,53,1,0,1,Bulk_Snooping,12,0,1,1,2,70.0,High,High access volume (53 records in 1 hr); Cross-department access (Oncology -> Orthopedics)
+LOG_11601,2026-11-08 13:20:00,DOC_103,Doctor,Neurology,PAT_1111,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,13,1,0,1,3,29.8,Low,Normal clinical access pattern
+LOG_11603,2026-11-03 13:42:00,NUR_203,Nurse,Orthopedics,PAT_1020,Orthopedics,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,13,0,0,2,4,9.2,Low,Normal clinical access pattern
+LOG_11607,2026-11-04 14:41:00,DOC_101,Doctor,Cardiology,PAT_1013,Neurology,VIEW_EHR,1,0,16,0,0,1,Cross_Department_Snooping,14,0,1,1,2,70.0,High,High access volume (16 records in 1 hr); Cross-department access (Cardiology -> Neurology)
+LOG_11610,2026-11-23 11:54:00,NUR_201,Nurse,Cardiology,PAT_1027,Cardiology,VIEW_LABS,1,1,5,0,0,0,Normal,11,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_11616,2026-11-09 14:21:00,NUR_203,Nurse,Orthopedics,PAT_1193,Neurology,VIEW_EHR,1,0,38,0,0,1,Bulk_Snooping,14,0,1,2,2,57.7,Medium,High access volume (38 records in 1 hr); Cross-department access (Orthopedics -> Neurology)
+LOG_11618,2026-11-26 02:02:00,DOC_101,Doctor,Cardiology,PAT_1127,Neurology,VIEW_EHR,1,0,12,0,1,1,Off_Hour_Access,2,0,1,1,2,70.0,High,Cross-department access (Cardiology -> Neurology); Access outside assigned shift hours
+LOG_11620,2026-11-05 08:27:00,NUR_201,Nurse,Cardiology,PAT_1024,Cardiology,VIEW_EHR,1,1,4,0,0,0,Normal,8,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_11623,2026-11-14 16:28:00,DOC_101,Doctor,Cardiology,PAT_1078,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,16,1,0,1,4,67.0,Medium,Normal clinical access pattern
+LOG_11627,2026-11-04 02:26:00,REC_301,Receptionist,General,PAT_1126,General,VIEW_EHR,1,1,5,0,1,1,Off_Hour_Access,2,0,0,3,2,29.1,Low,Access outside assigned shift hours
+LOG_11628,2026-11-09 18:44:00,NUR_201,Nurse,Cardiology,PAT_1186,Cardiology,VIEW_LABS,1,1,1,0,0,0,Normal,18,0,0,2,3,32.1,Low,Normal clinical access pattern
+LOG_11629,2026-11-24 17:06:00,DOC_101,Doctor,Cardiology,PAT_1106,Cardiology,VIEW_LABS,1,1,2,0,0,0,Normal,17,0,0,1,3,12.5,Low,Normal clinical access pattern
+LOG_11633,2026-11-10 12:08:00,DOC_103,Doctor,Neurology,PAT_1029,Neurology,VIEW_LABS,1,1,4,0,0,0,Normal,12,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_11638,2026-11-17 11:41:00,ADM_401,Admin,Administration,PAT_1111,Neurology,VIEW_EHR,1,0,18,0,0,1,Cross_Department_Snooping,11,0,0,4,2,74.3,High,High access volume (18 records in 1 hr)
+LOG_11641,2026-11-12 14:09:00,DOC_101,Doctor,Cardiology,PAT_1186,Cardiology,VIEW_LABS,1,1,4,0,0,0,Normal,14,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_11642,2026-11-13 11:01:00,DOC_103,Doctor,Neurology,PAT_1140,Neurology,VIEW_EHR,1,1,5,0,0,0,Normal,11,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_11645,2026-11-07 11:18:00,DOC_101,Doctor,Cardiology,PAT_1006,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,11,1,0,1,2,50.5,Medium,Normal clinical access pattern
+LOG_11647,2026-11-21 06:57:00,NUR_202,Nurse,Oncology,PAT_1086,Oncology,VIEW_LABS,1,1,3,0,0,0,Normal,6,1,0,2,3,40.2,Medium,Normal clinical access pattern
+LOG_11648,2026-11-19 16:06:00,DOC_102,Doctor,Oncology,PAT_1051,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,16,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_11653,2026-11-03 13:15:00,NUR_202,Nurse,Oncology,PAT_1137,General,VIEW_EHR,1,0,14,0,1,1,Off_Hour_Access,13,0,1,2,2,57.7,Medium,Cross-department access (Oncology -> General); Access outside assigned shift hours
+LOG_11655,2026-11-10 02:49:00,NUR_203,Nurse,Orthopedics,PAT_1129,General,VIEW_EHR,1,0,15,0,1,1,Off_Hour_Access,2,0,1,2,2,57.7,Medium,High access volume (15 records in 1 hr); Cross-department access (Orthopedics -> General); Access outside assigned shift hours
+LOG_11657,2026-11-22 13:39:00,ADM_401,Admin,Administration,PAT_1038,Cardiology,VIEW_EHR,1,0,34,1,0,1,Bulk_Snooping,13,1,0,4,2,96.1,High,High access volume (34 records in 1 hr)
+LOG_11660,2026-11-13 09:48:00,DOC_103,Doctor,Neurology,PAT_1152,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,11,10,0,1,Restricted_Probing,9,0,1,1,5,67.9,Medium,Cross-department access (Neurology -> General); Repeated restricted access failures (10 attempts)
+LOG_11661,2026-11-24 11:31:00,DOC_102,Doctor,Oncology,PAT_1014,Oncology,VIEW_LABS,1,1,1,0,0,0,Normal,11,0,0,1,3,20.7,Low,Normal clinical access pattern
+LOG_11662,2026-11-21 10:04:00,REC_301,Receptionist,General,PAT_1047,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,10,1,0,3,1,54.3,Medium,Normal clinical access pattern
+LOG_11663,2026-11-10 02:15:00,NUR_202,Nurse,Oncology,PAT_1190,Oncology,VIEW_LABS,1,1,4,0,0,0,Normal,2,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_11666,2026-11-14 15:44:00,NUR_203,Nurse,Orthopedics,PAT_1087,Orthopedics,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,15,1,0,2,4,49.2,Medium,Normal clinical access pattern
+LOG_11667,2026-11-20 18:33:00,NUR_201,Nurse,Cardiology,PAT_1162,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,18,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11668,2026-11-02 00:09:00,NUR_202,Nurse,Oncology,PAT_1119,Oncology,VIEW_LABS,1,1,2,0,0,0,Normal,0,0,0,2,3,0.0,Low,Normal clinical access pattern
+LOG_11669,2026-11-10 09:21:00,NUR_202,Nurse,Oncology,PAT_1024,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,12,9,0,1,Restricted_Probing,9,0,1,2,5,63.5,Medium,Cross-department access (Oncology -> Cardiology); Repeated restricted access failures (9 attempts)
+LOG_11670,2026-11-04 11:55:00,ADM_401,Admin,Administration,PAT_1013,Neurology,VIEW_EHR,1,0,3,0,0,0,Normal,11,0,0,4,2,60.0,Medium,User not part of patient's assigned care team
+LOG_11672,2026-11-08 11:34:00,DOC_101,Doctor,Cardiology,PAT_1182,Cardiology,VIEW_EHR,1,1,1,0,0,0,Normal,11,1,0,1,2,64.4,Medium,Normal clinical access pattern
+LOG_11676,2026-11-19 17:21:00,NUR_203,Nurse,Orthopedics,PAT_1168,Orthopedics,VIEW_LABS,1,1,3,0,0,0,Normal,17,0,0,2,3,6.9,Low,Normal clinical access pattern
+LOG_11680,2026-11-19 02:26:00,NUR_203,Nurse,Orthopedics,PAT_1096,Cardiology,VIEW_EHR,1,0,15,0,1,1,Off_Hour_Access,2,0,1,2,2,57.7,Medium,High access volume (15 records in 1 hr); Cross-department access (Orthopedics -> Cardiology); Access outside assigned shift hours
+LOG_11681,2026-11-22 13:00:00,NUR_202,Nurse,Oncology,PAT_1156,Cardiology,VIEW_EHR,1,0,13,1,0,1,Cross_Department_Snooping,13,1,1,2,2,84.8,High,Cross-department access (Oncology -> Cardiology)
+LOG_11682,2026-11-15 23:14:00,NUR_202,Nurse,Oncology,PAT_1146,Oncology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,23,1,0,2,4,49.2,Medium,Normal clinical access pattern
+LOG_11683,2026-11-15 16:41:00,DOC_102,Doctor,Oncology,PAT_1110,Oncology,VIEW_LABS,1,1,4,0,0,0,Normal,16,1,0,1,3,29.6,Low,Normal clinical access pattern
+LOG_11685,2026-11-04 11:33:00,REC_301,Receptionist,General,PAT_1085,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,11,0,0,3,1,39.0,Low,Normal clinical access pattern
+LOG_11686,2026-11-06 14:12:00,NUR_203,Nurse,Orthopedics,PAT_1175,Oncology,VIEW_EHR,1,0,11,1,0,1,Cross_Department_Snooping,14,0,1,2,2,57.7,Medium,Cross-department access (Orthopedics -> Oncology)
+LOG_11689,2026-11-14 04:18:00,NUR_202,Nurse,Oncology,PAT_1050,Oncology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,4,1,0,2,4,64.5,Medium,Normal clinical access pattern
+LOG_11690,2026-11-16 13:49:00,DOC_102,Doctor,Oncology,PAT_1174,Cardiology,VIEW_EHR,1,0,45,0,0,1,Bulk_Snooping,13,0,1,1,2,70.0,High,High access volume (45 records in 1 hr); Cross-department access (Oncology -> Cardiology)
+LOG_11691,2026-11-12 13:29:00,NUR_201,Nurse,Cardiology,PAT_1132,Cardiology,VIEW_LABS,1,1,5,0,0,0,Normal,13,0,0,2,3,11.4,Low,Normal clinical access pattern
+LOG_11692,2026-11-05 15:57:00,DOC_103,Doctor,Neurology,PAT_1160,Neurology,VIEW_LABS,1,1,3,0,0,0,Normal,15,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_11693,2026-11-05 16:21:00,ADM_401,Admin,Administration,PAT_1004,General,VIEW_EHR,1,0,15,1,0,1,Cross_Department_Snooping,16,0,0,4,2,74.3,High,High access volume (15 records in 1 hr)
+LOG_11695,2026-11-15 12:41:00,DOC_101,Doctor,Cardiology,PAT_1186,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,12,1,0,1,2,50.5,Medium,Normal clinical access pattern
+LOG_11700,2026-11-06 12:08:00,DOC_101,Doctor,Cardiology,PAT_1059,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,12,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_11701,2026-11-22 10:21:00,NUR_203,Nurse,Orthopedics,PAT_1079,Orthopedics,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,10,1,0,2,4,51.0,Medium,Normal clinical access pattern
+LOG_11702,2026-11-17 04:27:00,NUR_202,Nurse,Oncology,PAT_1147,Oncology,VIEW_EHR,1,1,6,0,0,0,Normal,4,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_11703,2026-11-26 16:39:00,REC_301,Receptionist,General,PAT_1092,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,16,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_11706,2026-11-22 16:28:00,NUR_201,Nurse,Cardiology,PAT_1106,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,16,1,0,2,4,51.0,Medium,Normal clinical access pattern
+LOG_11707,2026-11-11 12:09:00,NUR_203,Nurse,Orthopedics,PAT_1184,Orthopedics,VIEW_EHR,1,1,3,0,0,0,Normal,12,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_11710,2026-11-14 13:45:00,DOC_101,Doctor,Cardiology,PAT_1027,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,13,1,0,1,4,67.0,Medium,Normal clinical access pattern
+LOG_11711,2026-11-21 11:56:00,ADM_401,Admin,Administration,PAT_1020,Orthopedics,VIEW_EHR,1,0,51,1,0,1,Bulk_Snooping,11,1,0,4,2,96.1,High,High access volume (51 records in 1 hr)
+LOG_11716,2026-11-12 12:37:00,ADM_401,Admin,Administration,PAT_1133,Oncology,VIEW_EHR,1,0,4,0,0,0,Normal,12,0,0,4,2,58.2,Medium,User not part of patient's assigned care team
+LOG_11717,2026-11-25 08:03:00,NUR_203,Nurse,Orthopedics,PAT_1184,Orthopedics,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,8,0,0,2,4,34.5,Low,Normal clinical access pattern
+LOG_11720,2026-11-16 14:41:00,DOC_102,Doctor,Oncology,PAT_1147,Oncology,VIEW_LABS,1,1,4,0,0,0,Normal,14,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_11721,2026-11-13 15:33:00,DOC_103,Doctor,Neurology,PAT_1196,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,0,5,5,0,1,Restricted_Probing,15,0,1,1,5,53.7,Medium,Cross-department access (Neurology -> Cardiology); Repeated restricted access failures (5 attempts)
+LOG_11723,2026-11-17 12:49:00,NUR_201,Nurse,Cardiology,PAT_1166,Neurology,VIEW_EHR,1,0,20,0,0,1,Cross_Department_Snooping,12,0,1,2,2,57.7,Medium,High access volume (20 records in 1 hr); Cross-department access (Cardiology -> Neurology)
+LOG_11728,2026-11-02 10:17:00,NUR_201,Nurse,Cardiology,PAT_1176,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,10,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11729,2026-11-04 08:46:00,NUR_201,Nurse,Cardiology,PAT_1154,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,8,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11731,2026-11-10 16:25:00,NUR_203,Nurse,Orthopedics,PAT_1184,Orthopedics,VIEW_LABS,1,1,4,0,0,0,Normal,16,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_11736,2026-11-05 10:52:00,REC_301,Receptionist,General,PAT_1163,Orthopedics,VIEW_EHR,1,0,36,0,0,1,Bulk_Snooping,10,0,1,3,2,67.7,Medium,High access volume (36 records in 1 hr); Cross-department access (General -> Orthopedics)
+LOG_11740,2026-11-08 15:47:00,DOC_101,Doctor,Cardiology,PAT_1135,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,9,5,0,1,Restricted_Probing,15,1,1,1,5,91.8,High,Cross-department access (Cardiology -> General); Repeated restricted access failures (5 attempts)
+LOG_11741,2026-11-08 03:46:00,NUR_202,Nurse,Oncology,PAT_1179,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,3,1,0,2,4,58.4,Medium,Normal clinical access pattern
+LOG_11745,2026-11-12 12:17:00,DOC_101,Doctor,Cardiology,PAT_1196,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,12,6,0,1,Restricted_Probing,12,0,0,1,5,40.1,Medium,Repeated restricted access failures (6 attempts)
+LOG_11749,2026-11-02 10:15:00,DOC_101,Doctor,Cardiology,PAT_1182,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,10,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_11751,2026-11-15 15:12:00,REC_301,Receptionist,General,PAT_1200,Neurology,VIEW_EHR,1,0,11,1,0,1,Cross_Department_Snooping,15,1,1,3,2,89.7,High,Cross-department access (General -> Neurology)
+LOG_11754,2026-11-09 15:17:00,NUR_203,Nurse,Orthopedics,PAT_1120,Orthopedics,VIEW_EHR,1,1,6,0,0,0,Normal,15,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_11756,2026-11-21 14:32:00,NUR_203,Nurse,Orthopedics,PAT_1021,Neurology,VIEW_EHR,1,0,10,0,0,1,Cross_Department_Snooping,14,1,1,2,2,84.8,High,Cross-department access (Orthopedics -> Neurology)
+LOG_11757,2026-11-14 21:26:00,NUR_202,Nurse,Oncology,PAT_1070,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,21,1,0,2,2,50.6,Medium,Normal clinical access pattern
+LOG_11758,2026-11-12 13:25:00,ADM_401,Admin,Administration,PAT_1011,Cardiology,UPDATE_PRESCRIPTION,1,0,5,0,0,0,Normal,13,0,0,4,4,74.6,High,User not part of patient's assigned care team
+LOG_11759,2026-11-08 09:34:00,DOC_102,Doctor,Oncology,PAT_1054,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,9,1,0,1,2,39.5,Low,Normal clinical access pattern
+LOG_11760,2026-11-17 16:51:00,ADM_401,Admin,Administration,PAT_1024,Cardiology,VIEW_EHR,1,0,4,0,0,0,Normal,16,0,0,4,2,58.2,Medium,User not part of patient's assigned care team
+LOG_11764,2026-11-04 11:41:00,ADM_401,Admin,Administration,PAT_1142,Neurology,VIEW_LABS,1,0,1,0,0,0,Normal,11,0,0,4,3,76.5,High,User not part of patient's assigned care team
+LOG_11765,2026-11-01 08:19:00,NUR_203,Nurse,Orthopedics,PAT_1035,Orthopedics,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,8,1,0,2,4,64.5,Medium,Normal clinical access pattern
+LOG_11766,2026-11-21 17:28:00,NUR_203,Nurse,Orthopedics,PAT_1010,Orthopedics,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,17,1,0,2,4,63.5,Medium,Normal clinical access pattern
+LOG_11771,2026-11-18 15:48:00,DOC_103,Doctor,Neurology,PAT_1142,Neurology,UPDATE_PRESCRIPTION,1,1,5,0,0,0,Normal,15,0,0,1,4,29.7,Low,Normal clinical access pattern
+LOG_11773,2026-11-05 13:11:00,ADM_401,Admin,Administration,PAT_1189,Orthopedics,VIEW_LABS,1,0,5,0,0,0,Normal,13,0,0,4,3,60.0,Medium,User not part of patient's assigned care team
+LOG_11774,2026-11-04 10:12:00,DOC_103,Doctor,Neurology,PAT_1126,General,VIEW_RESTRICTED_DIAGNOSIS,0,0,9,6,0,1,Restricted_Probing,10,0,1,1,5,67.9,Medium,Cross-department access (Neurology -> General); Repeated restricted access failures (6 attempts)
+LOG_11776,2026-11-14 15:07:00,NUR_201,Nurse,Cardiology,PAT_1145,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,15,1,0,2,4,64.5,Medium,Normal clinical access pattern
+LOG_11779,2026-11-05 14:47:00,ADM_401,Admin,Administration,PAT_1042,General,UPDATE_PRESCRIPTION,1,0,1,0,0,0,Normal,14,0,0,4,4,79.9,High,User not part of patient's assigned care team
+LOG_11780,2026-11-15 08:09:00,NUR_201,Nurse,Cardiology,PAT_1106,Cardiology,VIEW_LABS,1,1,4,0,0,0,Normal,8,1,0,2,3,39.3,Low,Normal clinical access pattern
+LOG_11781,2026-11-21 15:42:00,DOC_102,Doctor,Oncology,PAT_1127,Neurology,VIEW_RESTRICTED_DIAGNOSIS,0,0,11,8,0,1,Restricted_Probing,15,1,1,1,5,91.8,High,Cross-department access (Oncology -> Neurology); Repeated restricted access failures (8 attempts)
+LOG_11782,2026-11-10 13:36:00,NUR_202,Nurse,Oncology,PAT_1022,General,VIEW_EHR,1,0,9,0,1,1,Off_Hour_Access,13,0,1,2,2,57.7,Medium,Cross-department access (Oncology -> General); Access outside assigned shift hours
+LOG_11784,2026-11-09 14:35:00,NUR_202,Nurse,Oncology,PAT_1091,Neurology,VIEW_RESTRICTED_DIAGNOSIS,0,0,10,4,0,1,Restricted_Probing,14,0,1,2,5,63.5,Medium,Cross-department access (Oncology -> Neurology); Repeated restricted access failures (4 attempts)
+LOG_11788,2026-11-23 15:29:00,NUR_203,Nurse,Orthopedics,PAT_1003,Oncology,VIEW_EHR,1,0,46,0,0,1,Bulk_Snooping,15,0,1,2,2,57.7,Medium,High access volume (46 records in 1 hr); Cross-department access (Orthopedics -> Oncology)
+LOG_11791,2026-11-01 15:03:00,DOC_102,Doctor,Oncology,PAT_1093,Oncology,VIEW_EHR,1,1,5,0,0,0,Normal,15,1,0,1,2,36.3,Low,Normal clinical access pattern
+LOG_11795,2026-11-08 14:46:00,REC_301,Receptionist,General,PAT_1042,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,14,1,0,3,1,56.3,Medium,Normal clinical access pattern
+LOG_11796,2026-11-17 13:04:00,DOC_103,Doctor,Neurology,PAT_1030,Neurology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,13,0,0,1,4,40.1,Medium,Normal clinical access pattern
+LOG_11798,2026-11-03 14:38:00,DOC_102,Doctor,Oncology,PAT_1175,Oncology,VIEW_LABS,1,1,4,0,0,0,Normal,14,0,0,1,3,4.8,Low,Normal clinical access pattern
+LOG_11800,2026-11-17 12:44:00,REC_301,Receptionist,General,PAT_1126,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,12,0,0,3,1,54.5,Medium,Normal clinical access pattern
+LOG_11802,2026-11-04 16:10:00,DOC_103,Doctor,Neurology,PAT_1083,General,VIEW_EHR,1,0,52,0,0,1,Bulk_Snooping,16,0,1,1,2,70.0,High,High access volume (52 records in 1 hr); Cross-department access (Neurology -> General)
+LOG_11803,2026-11-05 17:32:00,NUR_201,Nurse,Cardiology,PAT_1164,Cardiology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,17,0,0,2,4,9.2,Low,Normal clinical access pattern
+LOG_11804,2026-11-12 12:18:00,ADM_401,Admin,Administration,PAT_1003,Oncology,VIEW_LABS,1,0,3,0,0,0,Normal,12,0,0,4,3,64.5,Medium,User not part of patient's assigned care team
+LOG_11810,2026-11-25 22:58:00,NUR_202,Nurse,Oncology,PAT_1155,Oncology,VIEW_EHR,1,1,3,0,0,0,Normal,22,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_11814,2026-11-02 14:33:00,DOC_102,Doctor,Oncology,PAT_1147,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,14,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_11817,2026-11-10 15:42:00,DOC_103,Doctor,Neurology,PAT_1088,Neurology,VIEW_EHR,1,1,6,0,0,0,Normal,15,0,0,1,2,49.4,Medium,Normal clinical access pattern
+LOG_11821,2026-11-21 13:02:00,DOC_102,Doctor,Oncology,PAT_1181,Oncology,VIEW_LABS,1,1,5,0,0,0,Normal,13,1,0,1,3,44.9,Medium,Normal clinical access pattern
+LOG_11824,2026-11-18 02:56:00,DOC_102,Doctor,Oncology,PAT_1072,General,VIEW_EHR,1,0,14,0,1,1,Off_Hour_Access,2,0,1,1,2,70.0,High,Cross-department access (Oncology -> General); Access outside assigned shift hours
+LOG_11826,2026-11-26 15:24:00,DOC_101,Doctor,Cardiology,PAT_1094,Cardiology,VIEW_LABS,1,1,3,0,0,0,Normal,15,0,0,1,3,9.5,Low,Normal clinical access pattern
+LOG_11828,2026-11-18 08:52:00,DOC_101,Doctor,Cardiology,PAT_1162,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,8,0,0,1,2,23.9,Low,Normal clinical access pattern
+LOG_11829,2026-11-16 13:51:00,NUR_202,Nurse,Oncology,PAT_1074,Cardiology,VIEW_EHR,1,0,6,0,1,1,Off_Hour_Access,13,0,1,2,2,57.7,Medium,Cross-department access (Oncology -> Cardiology); Access outside assigned shift hours
+LOG_11830,2026-11-02 09:41:00,DOC_101,Doctor,Cardiology,PAT_1173,Cardiology,VIEW_EHR,1,1,1,0,0,0,Normal,9,0,0,1,2,35.3,Low,Normal clinical access pattern
+LOG_11836,2026-11-21 15:55:00,REC_301,Receptionist,General,PAT_1089,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,15,1,0,3,1,54.3,Medium,Normal clinical access pattern
+LOG_11840,2026-11-23 16:20:00,ADM_401,Admin,Administration,PAT_1185,Oncology,VIEW_EHR,1,0,3,0,0,0,Normal,16,0,0,4,2,60.0,Medium,User not part of patient's assigned care team
+LOG_11841,2026-11-25 11:08:00,DOC_101,Doctor,Cardiology,PAT_1018,Cardiology,VIEW_EHR,1,1,4,0,0,0,Normal,11,0,0,1,2,22.2,Low,Normal clinical access pattern
+LOG_11843,2026-11-08 15:24:00,DOC_101,Doctor,Cardiology,PAT_1169,Cardiology,VIEW_EHR,1,1,5,0,0,0,Normal,15,1,0,1,2,36.3,Low,Normal clinical access pattern
+LOG_11845,2026-11-15 09:44:00,REC_301,Receptionist,General,PAT_1058,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,9,1,0,3,1,54.3,Medium,Normal clinical access pattern
+LOG_11847,2026-11-05 10:34:00,DOC_101,Doctor,Cardiology,PAT_1078,Cardiology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,10,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_11852,2026-11-07 15:25:00,NUR_201,Nurse,Cardiology,PAT_1174,Cardiology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,15,1,0,2,4,64.5,Medium,Normal clinical access pattern
+LOG_11855,2026-11-25 10:18:00,REC_301,Receptionist,General,PAT_1099,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,10,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_11865,2026-11-21 13:03:00,NUR_203,Nurse,Orthopedics,PAT_1079,Orthopedics,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,13,1,0,2,4,51.0,Medium,Normal clinical access pattern
+LOG_11868,2026-11-21 15:14:00,ADM_401,Admin,Administration,PAT_1040,Orthopedics,VIEW_EHR,1,0,9,0,0,1,Cross_Department_Snooping,15,1,0,4,2,96.1,High,User not part of patient's assigned care team
+LOG_11870,2026-11-10 16:25:00,REC_301,Receptionist,General,PAT_1193,Neurology,VIEW_EHR,1,0,16,1,0,1,Cross_Department_Snooping,16,0,1,3,2,67.7,Medium,High access volume (16 records in 1 hr); Cross-department access (General -> Neurology)
+LOG_11876,2026-11-09 10:21:00,REC_301,Receptionist,General,PAT_1083,General,VIEW_DEMOGRAPHICS,1,1,1,0,0,0,Normal,10,0,0,3,1,66.7,Medium,Normal clinical access pattern
+LOG_11877,2026-11-03 17:18:00,DOC_102,Doctor,Oncology,PAT_1175,Oncology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,17,0,0,1,4,49.6,Medium,Normal clinical access pattern
+LOG_11878,2026-11-21 10:53:00,NUR_203,Nurse,Orthopedics,PAT_1167,Orthopedics,VIEW_LABS,1,1,4,0,0,0,Normal,10,1,0,2,3,39.3,Low,Normal clinical access pattern
+LOG_11879,2026-11-11 13:23:00,ADM_401,Admin,Administration,PAT_1191,Oncology,UPDATE_PRESCRIPTION,1,0,5,0,0,0,Normal,13,0,0,4,4,74.6,High,User not part of patient's assigned care team
+LOG_11881,2026-11-03 14:32:00,REC_301,Receptionist,General,PAT_1080,General,VIEW_DEMOGRAPHICS,1,1,4,0,0,0,Normal,14,0,0,3,1,31.9,Low,Normal clinical access pattern
+LOG_11882,2026-11-06 03:30:00,NUR_202,Nurse,Oncology,PAT_1119,Oncology,VIEW_EHR,1,1,2,0,0,0,Normal,3,0,0,2,2,15.1,Low,Normal clinical access pattern
+LOG_11883,2026-11-09 02:41:00,NUR_202,Nurse,Oncology,PAT_1155,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,2,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_11884,2026-11-16 15:56:00,NUR_203,Nurse,Orthopedics,PAT_1063,Orthopedics,VIEW_EHR,1,1,1,0,0,0,Normal,15,0,0,2,2,27.9,Low,Normal clinical access pattern
+LOG_11887,2026-11-11 10:23:00,DOC_102,Doctor,Oncology,PAT_1185,Oncology,VIEW_EHR,1,1,1,0,0,0,Normal,10,0,0,1,2,35.3,Low,Normal clinical access pattern
+LOG_11889,2026-11-03 12:55:00,DOC_102,Doctor,Oncology,PAT_1110,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,12,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_11892,2026-11-03 10:08:00,ADM_401,Admin,Administration,PAT_1056,Orthopedics,VIEW_EHR,1,0,5,0,0,0,Normal,10,0,0,4,2,63.8,Medium,User not part of patient's assigned care team
+LOG_11893,2026-11-15 02:07:00,DOC_103,Doctor,Neurology,PAT_1004,General,VIEW_EHR,1,0,7,0,1,1,Off_Hour_Access,2,1,1,1,2,86.5,High,Cross-department access (Neurology -> General); Access outside assigned shift hours
+LOG_11895,2026-11-13 10:56:00,NUR_201,Nurse,Cardiology,PAT_1164,Cardiology,VIEW_EHR,1,1,42,1,0,1,Bulk_Snooping,10,0,0,2,2,24.3,Low,High access volume (42 records in 1 hr)
+LOG_11898,2026-11-05 15:05:00,ADM_401,Admin,Administration,PAT_1132,Cardiology,VIEW_EHR,1,0,4,0,0,0,Normal,15,0,0,4,2,58.2,Medium,User not part of patient's assigned care team
+LOG_11899,2026-11-25 03:07:00,NUR_202,Nurse,Oncology,PAT_1071,Oncology,UPDATE_PRESCRIPTION,1,1,4,0,0,0,Normal,3,0,0,2,4,17.6,Low,Normal clinical access pattern
+LOG_11900,2026-11-07 09:48:00,NUR_201,Nurse,Cardiology,PAT_1067,Cardiology,VIEW_LABS,1,1,6,0,0,0,Normal,9,1,0,2,3,56.4,Medium,Normal clinical access pattern
+LOG_11903,2026-11-07 06:37:00,NUR_202,Nurse,Oncology,PAT_1041,Oncology,UPDATE_PRESCRIPTION,1,1,3,0,0,0,Normal,6,1,0,2,4,51.0,Medium,Normal clinical access pattern
+LOG_11904,2026-11-09 09:45:00,DOC_101,Doctor,Cardiology,PAT_1001,Cardiology,VIEW_EHR,1,1,3,0,0,0,Normal,9,0,0,1,2,12.3,Low,Normal clinical access pattern
+LOG_11905,2026-11-19 13:50:00,NUR_201,Nurse,Cardiology,PAT_1001,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,4,9,0,1,Restricted_Probing,13,0,0,2,5,17.6,Low,Repeated restricted access failures (9 attempts)
+LOG_11906,2026-11-24 19:28:00,NUR_202,Nurse,Oncology,PAT_1170,Oncology,VIEW_EHR,1,1,6,0,0,0,Normal,19,0,0,2,2,24.3,Low,Normal clinical access pattern
+LOG_11912,2026-11-22 16:39:00,DOC_101,Doctor,Cardiology,PAT_1196,Cardiology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,16,1,0,1,4,65.2,Medium,Normal clinical access pattern
+LOG_11913,2026-11-23 02:46:00,DOC_102,Doctor,Oncology,PAT_1070,Oncology,VIEW_EHR,1,1,7,0,1,1,Off_Hour_Access,2,0,0,1,2,49.4,Medium,Access outside assigned shift hours
+LOG_11919,2026-11-09 15:56:00,DOC_103,Doctor,Neurology,PAT_1091,Neurology,VIEW_EHR,1,1,1,0,0,0,Normal,15,0,0,1,2,35.3,Low,Normal clinical access pattern
+LOG_11922,2026-11-24 11:51:00,ADM_401,Admin,Administration,PAT_1062,Neurology,VIEW_RESTRICTED_DIAGNOSIS,0,0,4,6,0,1,Restricted_Probing,11,0,0,4,5,65.1,Medium,Repeated restricted access failures (6 attempts)
+LOG_11924,2026-11-11 17:48:00,ADM_401,Admin,Administration,PAT_1089,General,VIEW_LABS,1,0,4,0,0,0,Normal,17,0,0,4,3,62.7,Medium,User not part of patient's assigned care team
+LOG_11927,2026-11-13 13:44:00,REC_301,Receptionist,General,PAT_1008,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,13,0,0,3,1,39.0,Low,Normal clinical access pattern
+LOG_11940,2026-11-22 13:12:00,REC_301,Receptionist,General,PAT_1194,General,VIEW_EHR,1,1,45,1,0,1,Bulk_Snooping,13,1,0,3,2,64.0,Medium,High access volume (45 records in 1 hr)
+LOG_11941,2026-11-25 14:49:00,DOC_101,Doctor,Cardiology,PAT_1018,Cardiology,VIEW_EHR,1,1,2,0,0,0,Normal,14,0,0,1,2,25.3,Low,Normal clinical access pattern
+LOG_11946,2026-11-22 11:06:00,DOC_103,Doctor,Neurology,PAT_1171,Neurology,UPDATE_PRESCRIPTION,1,1,1,0,0,0,Normal,11,1,0,1,4,67.0,Medium,Normal clinical access pattern
+LOG_11947,2026-11-22 13:35:00,DOC_103,Doctor,Neurology,PAT_1064,Cardiology,VIEW_EHR,1,0,10,1,0,1,Cross_Department_Snooping,13,1,1,1,2,86.5,High,Cross-department access (Neurology -> Cardiology)
+LOG_11948,2026-11-14 12:24:00,NUR_203,Nurse,Orthopedics,PAT_1178,Orthopedics,VIEW_LABS,1,1,4,0,0,0,Normal,12,1,0,2,3,39.3,Low,Normal clinical access pattern
+LOG_11949,2026-11-13 15:44:00,DOC_101,Doctor,Cardiology,PAT_1169,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,6,7,0,1,Restricted_Probing,15,0,0,1,5,40.1,Medium,Repeated restricted access failures (7 attempts)
+LOG_11951,2026-11-26 13:04:00,NUR_203,Nurse,Orthopedics,PAT_1163,Orthopedics,VIEW_EHR,1,1,3,0,0,0,Normal,13,0,0,2,2,10.6,Low,Normal clinical access pattern
+LOG_11952,2026-11-18 15:41:00,DOC_102,Doctor,Oncology,PAT_1098,Oncology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,15,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_11953,2026-11-08 16:07:00,NUR_201,Nurse,Cardiology,PAT_1169,Cardiology,VIEW_RESTRICTED_DIAGNOSIS,0,1,12,7,0,1,Restricted_Probing,16,1,0,2,5,63.5,Medium,Repeated restricted access failures (7 attempts)
+LOG_11955,2026-11-06 11:39:00,DOC_103,Doctor,Neurology,PAT_1043,Neurology,UPDATE_PRESCRIPTION,1,1,2,0,0,0,Normal,11,0,0,1,4,32.5,Low,Normal clinical access pattern
+LOG_11964,2026-11-21 08:31:00,REC_301,Receptionist,General,PAT_1195,General,VIEW_DEMOGRAPHICS,1,1,6,0,0,0,Normal,8,1,0,3,1,74.9,High,Normal clinical access pattern
+LOG_11967,2026-11-10 17:03:00,NUR_201,Nurse,Cardiology,PAT_1112,Cardiology,VIEW_EHR,1,1,4,0,0,0,Normal,17,0,0,2,2,9.4,Low,Normal clinical access pattern
+LOG_11968,2026-11-19 23:48:00,NUR_202,Nurse,Oncology,PAT_1180,Oncology,VIEW_LABS,1,1,4,0,0,0,Normal,23,0,0,2,3,5.0,Low,Normal clinical access pattern
+LOG_11970,2026-11-24 09:53:00,ADM_401,Admin,Administration,PAT_1106,Cardiology,VIEW_LABS,1,0,3,0,0,0,Normal,9,0,0,4,3,64.5,Medium,User not part of patient's assigned care team
+LOG_11971,2026-11-14 14:16:00,NUR_203,Nurse,Orthopedics,PAT_1040,Orthopedics,VIEW_LABS,1,1,5,0,0,0,Normal,14,1,0,2,3,48.7,Medium,Normal clinical access pattern
+LOG_11982,2026-11-25 08:58:00,REC_301,Receptionist,General,PAT_1022,General,VIEW_DEMOGRAPHICS,1,1,3,0,0,0,Normal,8,0,0,3,1,37.4,Low,Normal clinical access pattern
+LOG_11983,2026-11-12 11:13:00,ADM_401,Admin,Administration,PAT_1067,Cardiology,VIEW_LABS,1,0,6,0,0,0,Normal,11,0,0,4,3,74.2,High,User not part of patient's assigned care team
+LOG_11984,2026-11-07 04:32:00,NUR_202,Nurse,Oncology,PAT_1139,Oncology,UPDATE_PRESCRIPTION,1,1,6,0,0,0,Normal,4,1,0,2,4,63.5,Medium,Normal clinical access pattern
+LOG_11993,2026-11-04 12:06:00,ADM_401,Admin,Administration,PAT_1044,Orthopedics,UPDATE_PRESCRIPTION,1,0,3,0,0,0,Normal,12,0,0,4,4,71.4,High,User not part of patient's assigned care team
+LOG_11996,2026-11-26 15:19:00,REC_301,Receptionist,General,PAT_1022,General,VIEW_DEMOGRAPHICS,1,1,2,0,0,0,Normal,15,0,0,3,1,39.0,Low,Normal clinical access pattern
+LOG_11997,2026-11-20 11:36:00,REC_301,Receptionist,General,PAT_1089,General,VIEW_DEMOGRAPHICS,1,1,5,0,0,0,Normal,11,0,0,3,1,44.1,Medium,Normal clinical access pattern
+LOG_11999,2026-11-05 16:59:00,ADM_401,Admin,Administration,PAT_1197,Neurology,UPDATE_PRESCRIPTION,1,0,2,0,0,0,Normal,16,0,0,4,4,70.0,High,User not part of patient's assigned care team
